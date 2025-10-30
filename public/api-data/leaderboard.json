@@ -1,0 +1,164 @@
+{
+  "leaderboard": [
+    {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 196,
+      "losses": 103,
+      "draws": 86,
+      "brokenCount": 0,
+      "okCount": 1,
+      "goodCount": 25,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "gpt-5",
+      "wins": 187,
+      "losses": 111,
+      "draws": 87,
+      "brokenCount": 0,
+      "okCount": 1,
+      "goodCount": 25,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 186,
+      "losses": 110,
+      "draws": 89,
+      "brokenCount": 0,
+      "okCount": 1,
+      "goodCount": 25,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "gemini-2.5-pro",
+      "wins": 183,
+      "losses": 116,
+      "draws": 86,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 24,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "gpt-5-mini",
+      "wins": 177,
+      "losses": 123,
+      "draws": 85,
+      "brokenCount": 0,
+      "okCount": 3,
+      "goodCount": 23,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "minimax-m2",
+      "wins": 161,
+      "losses": 154,
+      "draws": 70,
+      "brokenCount": 0,
+      "okCount": 3,
+      "goodCount": 23,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "grok-4-fast",
+      "wins": 148,
+      "losses": 132,
+      "draws": 77,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 22,
+      "ratedSpans": 24
+    },
+    {
+      "modelId": "claude-haiku-4.5",
+      "wins": 145,
+      "losses": 137,
+      "draws": 103,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 24,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "glm-4.6-exacto",
+      "wins": 140,
+      "losses": 135,
+      "draws": 96,
+      "brokenCount": 0,
+      "okCount": 1,
+      "goodCount": 24,
+      "ratedSpans": 25
+    },
+    {
+      "modelId": "gemini-2.5-flash",
+      "wins": 140,
+      "losses": 145,
+      "draws": 100,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 24,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 130,
+      "losses": 175,
+      "draws": 80,
+      "brokenCount": 0,
+      "okCount": 3,
+      "goodCount": 23,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "llama-4-maverick",
+      "wins": 127,
+      "losses": 188,
+      "draws": 70,
+      "brokenCount": 1,
+      "okCount": 2,
+      "goodCount": 23,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 121,
+      "losses": 163,
+      "draws": 101,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 24,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "glm-4.5-air",
+      "wins": 105,
+      "losses": 159,
+      "draws": 93,
+      "brokenCount": 0,
+      "okCount": 4,
+      "goodCount": 20,
+      "ratedSpans": 24
+    },
+    {
+      "modelId": "gemma-3-27b-it",
+      "wins": 102,
+      "losses": 193,
+      "draws": 90,
+      "brokenCount": 0,
+      "okCount": 2,
+      "goodCount": 24,
+      "ratedSpans": 26
+    },
+    {
+      "modelId": "gpt-oss-20b",
+      "wins": 98,
+      "losses": 202,
+      "draws": 85,
+      "brokenCount": 2,
+      "okCount": 4,
+      "goodCount": 20,
+      "ratedSpans": 26
+    }
+  ]
+}

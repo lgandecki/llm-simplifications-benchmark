@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s4",
+    "originalHtml": "But as errand-boy he did not turn out a great success.",
+    "originalText": "But as errand-boy he did not turn out a great success.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "But he was not very good at being an errand-boy.",
+    "claude-sonnet-4.5": "But he was not very good at being an errand-boy.",
+    "deepseek-r1t2-chimera": "But he was not very good as an errand-boy.",
+    "gemini-2.5-flash": "But he didn't do well as an errand-boy.",
+    "gemini-2.5-flash-preview-09-2025": "However, he did not do well as an errand boy.",
+    "gemini-2.5-pro": "But he was not a very good errand boy.",
+    "gemma-3-27b-it": "He was not very good at his job as a delivery boy.",
+    "glm-4.5-air": "But he wasn't a good errand boy.",
+    "glm-4.6-exacto": "He was not a good errand-boy.",
+    "gpt-5": "He was not a good errand boy.",
+    "gpt-5-mini": "He was not very successful as an errand boy.",
+    "gpt-oss-20b": "But as an errand boy, he did not become very successful.",
+    "grok-4-fast": "But he was not a great success as an errand boy.",
+    "kimi-k2-0905-exacto": "He was not a good errand-boy.",
+    "llama-4-maverick": "He wasn't very good as an errand boy.",
+    "minimax-m2": "But as a messenger, he wasn't very successful."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

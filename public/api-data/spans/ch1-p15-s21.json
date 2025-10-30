@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s21",
+    "originalHtml": "There was obviously no future in such work.",
+    "originalText": "There was obviously no future in such work.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "21"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "This kind of work clearly had no future.",
+    "claude-sonnet-4.5": "This work had no future.",
+    "deepseek-r1t2-chimera": "Clearly, this job had no chance to advance.",
+    "gemini-2.5-flash": "That work clearly had no future.",
+    "gemini-2.5-flash-preview-09-2025": "Clearly, there was no future in that kind of work.",
+    "gemini-2.5-pro": "That kind of work would not lead to a better future.",
+    "gemma-3-27b-it": "This work clearly wouldn't lead to anything good.",
+    "glm-4.5-air": "Such work clearly had no future.",
+    "glm-4.6-exacto": "This type of work had no future.",
+    "gpt-5": "That work clearly had no future.",
+    "gpt-5-mini": "That kind of work clearly had no future.",
+    "gpt-oss-20b": "That work had no future.",
+    "grok-4-fast": "It was clear that such work had no future.",
+    "kimi-k2-0905-exacto": "That job had no future.",
+    "llama-4-maverick": "This kind of work didn't have a good future.",
+    "minimax-m2": "This work clearly would not succeed."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

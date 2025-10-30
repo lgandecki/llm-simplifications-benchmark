@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s5",
+    "originalHtml": "He forgot his messages; he was easily diverted from the straight path of duty by the attractions of stray cats and dogs, which he followed down narrow alleys into unsavoury courts; by the comedies of the streets, which he contemplated open-mouthed, to the detriment of his employer&apos;s interests; or by the dramas of fallen horses, whose pathos and violence induced him sometimes to shriek pierceingly in a crowd, which disliked to be disturbed by sounds of distress in its quiet enjoyment of the national spectacle.",
+    "originalText": "He forgot his messages; he was easily diverted from the straight path of duty by the attractions of stray cats and dogs, which he followed down narrow alleys into unsavoury courts; by the comedies of the streets, which he contemplated open-mouthed, to the detriment of his employer's interests; or by the dramas of fallen horses, whose pathos and violence induced him sometimes to shriek pierceingly in a crowd, which disliked to be disturbed by sounds of distress in its quiet enjoyment of the national spectacle.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "5"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He forgot his messages because he got distracted too easily. He would follow stray cats and dogs down narrow alleys. He would stop to watch street events with his mouth open, ignoring his work. When he saw fallen horses, he would cry out loudly in the street, disturbing the people around him.",
+    "claude-sonnet-4.5": "He forgot his messages. Stray cats and dogs easily distracted him from his duties, and he followed them down narrow alleys into dirty courtyards. He stopped to watch street performances with his mouth hanging open, which hurt his employer's business. He also watched when horses fell down in the street. These scenes upset him so much that he sometimes screamed loudly in the crowd. The crowd didn't like being disturbed by his screams while they quietly watched the spectacle.",
+    "deepseek-r1t2-chimera": "He forgot his messages. He often got distracted by stray cats and dogs. He would follow them down narrow alleys into dirty streets. He would stand open-mouthed watching street performances, which hurt his employer's business. He sometimes screamed loudly when he saw horses fall. The sad and violent scenes upset him. The crowd didn't like being disturbed during their quiet enjoyment of the show.",
+    "gemini-2.5-flash": "He forgot his messages. He was easily distracted from his tasks. Stray cats and dogs often caught his attention. He would follow them down narrow alleys into unpleasant areas. He also watched interesting street scenes with his mouth open. This harmed his employer's business. Sometimes, he saw horses that had fallen. The sadness and violence of these scenes made him scream loudly in a crowd. Crowds did not like being disturbed by such cries while they quietly watched public events.",
+    "gemini-2.5-flash-preview-09-2025": "He forgot his errands. He was easily distracted from his work by many things. He followed stray cats and dogs down narrow, unpleasant alleys. He watched street performances with his mouth open, which hurt his employer's business. Also, he sometimes screamed loudly in a crowd when he saw a horse fall. The crowd did not like being bothered while enjoying the public scene.",
+    "gemini-2.5-pro": "He forgot his messages because he was easily distracted. He would follow stray cats and dogs down alleys. He also watched entertaining things on the street, which was bad for his employer's business. Sometimes, seeing a horse fall would make him scream loudly, which disturbed the watching crowd.",
+    "gemma-3-27b-it": "He often forgot what he was supposed to do. He got distracted easily. Stray cats and dogs would lead him into alleys. Street performances caught his attention, which caused problems for his boss. He also reacted strongly to injuries to horses, sometimes shouting loudly and bothering people watching.",
+    "glm-4.5-air": "He forgot messages easily. He got distracted by stray cats and dogs, following them down alleys. He watched street shows with his mouth open, which hurt his employer. He also screamed at fallen horses because he felt sad and scared. People didn't like this noise while they were enjoying events.",
+    "glm-4.6-exacto": "He forgot his messages. He was easily distracted from his duties by stray cats and dogs, which he followed into narrow alleys and dirty courts. He also got distracted by street comedies, watching them with his mouth open, which hurt his employer's interests. Sometimes, he was distracted by fallen horses, whose suffering and violence made him shriek loudly in a crowd. The crowd did not like being disturbed while they quietly enjoyed the national spectacle.",
+    "gpt-5": "He forgot his messages. He got easily distracted from his job by stray cats and dogs, and he followed them into narrow alleys and dirty yards. He stopped to watch street shows with his mouth open, which was bad for his employer. He also watched fallen horses. The sadness and struggle sometimes made him scream loudly in a crowd, and people there did not like being disturbed while they watched the public show.",
+    "gpt-5-mini": "He forgot his messages. He was easily distracted from his duties by stray cats and dogs and followed them down narrow alleys into dirty courts. He also stared, mouth open, at the street comedies, which hurt his employer's interests. Sometimes the sad, violent struggles of fallen horses made him scream loudly in a crowd. The crowd did not like being disturbed while enjoying the public spectacle.",
+    "gpt-oss-20b": "He forgot his messages. He was easily pulled away from his duties by stray cats and dogs. He followed them into narrow alleys and unsavory courtyards. He also got caught up in street shows, watching them wide-eyed, which hurt his boss. When he saw fallen horses, he sometimes screamed sharply, unsettling a crowd that didn't want to be disturbed during a national event.",
+    "grok-4-fast": "He forgot his messages. He easily got distracted from his duties. Stray cats and dogs attracted him. He followed them down narrow alleys into dirty courtyards. He watched funny street scenes with his mouth open. This hurt his employer's interests. He also watched scenes of horses that had fallen. Their sadness and violence sometimes made him scream loudly in a crowd. The crowd disliked being disturbed. It wanted to enjoy the national event in peace.",
+    "kimi-k2-0905-exacto": "He forgot what he was supposed to deliver. Stray cats and dogs pulled him off course. He stared at street shows and slowed his work. He even screamed when horses fell, upsetting the crowd.",
+    "llama-4-maverick": "He forgot his messages. He got distracted easily by stray cats and dogs, street comedies, and accidents involving horses. This caused problems for his employer and annoyed the people around him.",
+    "minimax-m2": "He forgot his messages. He easily got distracted from his work. He would follow stray cats and dogs down alleys into bad areas. He would stop to watch street shows, watching with his mouth open instead of working. He would also stop to watch fallen horses, sometimes screaming loudly in crowds that didn't want to be disturbed. All of this hurt his boss's interests."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

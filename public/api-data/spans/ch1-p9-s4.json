@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s4",
+    "originalHtml": "She considered herself to be of French descent, which might have been true; and after a good many years of married life with a licensed victualler of the more common sort, she provided for the years of widowhood by letting furnished apartments for gentlemen near Vauxhall Bridge Road in a square once of some splendour and still included in the district of Belgravia.",
+    "originalText": "She considered herself to be of French descent, which might have been true; and after a good many years of married life with a licensed victualler of the more common sort, she provided for the years of widowhood by letting furnished apartments for gentlemen near Vauxhall Bridge Road in a square once of some splendour and still included in the district of Belgravia.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "She believed she had French ancestors, which may have been true. After many years of marriage to a pub owner, she became a widow. To support herself, she rented out furnished apartments to gentlemen near Vauxhall Bridge Road in Belgravia.",
+    "claude-sonnet-4.5": "She thought she had French ancestors, which might have been true. After many years of marriage to a pub owner, her husband died. She then rented out furnished rooms to gentlemen. The rooms were near Vauxhall Bridge Road in a square that was once grand and was still part of Belgravia.",
+    "deepseek-r1t2-chimera": "She thought she had French roots, which might have been true. After many years of marriage to an ordinary pub owner, she prepared for her life as a widow. She did this by renting furnished rooms to gentlemen near Vauxhall Bridge Road. This was in an area that was once grand and is still part of Belgravia.",
+    "gemini-2.5-flash": "She believed she was French, and this might have been true. She was married for many years to a common pub owner. After he died, she prepared for her widowhood by renting furnished apartments to gentlemen. These were near Vauxhall Bridge Road, in an area of Belgravia that was once grand.",
+    "gemini-2.5-flash-preview-09-2025": "She thought she was French, and this might have been true. She was married for many years to a standard pub owner. To support herself as a widow, she began renting furnished apartments to gentlemen near Vauxhall Bridge Road. The apartments were in a square that was once splendid but was still considered part of the Belgravia district.",
+    "gemini-2.5-pro": "She believed she had French ancestors, which might have been true. She was married to a common pub owner for many years. When he died, she supported herself by renting furnished rooms to men in a nice square in the Belgravia district.",
+    "gemma-3-27b-it": "<Winnies-mother>She thought her family came from France, and this might be right.</Winnies-mother> She was married for many years to a pub owner. After he died, she earned money by renting rooms to men near Vauxhall Bridge Road. These rooms were in a once-grand square in the Belgravia area.",
+    "glm-4.5-air": "She believed she had French roots, which might be true. After many years of marriage to an ordinary pub owner, she prepared for when she would be a widow. She did this by renting furnished rooms to men in a nice square near Vauxhall Bridge Road. The square was still in the Belgravia district.",
+    "glm-4.6-exacto": "She thought she was French, and that might have been true. After many years of marriage to an ordinary pub owner, she made money as a widow. She rented furnished rooms to men near Vauxhall Bridge Road. The square was once grand and is still part of Belgravia.",
+    "gpt-5": "She believed she had French ancestry. This might have been true. After many years married to a common pub owner, she prepared for widowhood by renting furnished apartments to men near Vauxhall Bridge Road. The square had once been grand and was still part of Belgravia.",
+    "gpt-5-mini": "She believed she was of French descent, which might be true. After many years married to a licensed victualler, a fairly ordinary pub owner, she prepared for widowhood by renting furnished rooms to gentlemen near Vauxhall Bridge Road. The square had once been grand and is still part of Belgravia.",
+    "gpt-oss-20b": "She believed she was of French descent, which might have been true. After many years of marriage to a regular licensed wine dealer, she supported herself during her widow years by renting furnished apartments to men near Vauxhall Bridge Road, in a square that was once beautiful and is still in the Belgravia district.",
+    "grok-4-fast": "She believed she came from French ancestors. That might have been true. After many years of marriage to an ordinary pub owner, she prepared for her years as a widow. She rented furnished apartments to gentlemen near Vauxhall Bridge Road. The apartments were in a square that was once elegant. It is still part of Belgravia.",
+    "kimi-k2-0905-exacto": "She thought she had French ancestors; this might have been true. After many years married to a common pub owner, she prepared for widowhood by renting out rooms to men near Vauxhall Bridge Road. The square had once been grand and was still part of Belgravia.",
+    "llama-4-maverick": "She thought she was of French descent. She was married to a fairly ordinary pub owner for many years. After he died, she rented out furnished rooms to gentlemen to support herself. These rooms were near Vauxhall Bridge Road in a square that used to be grand and was in the Belgravia area.",
+    "minimax-m2": "She thought she was of French descent, which might have been true. She was married for many years to an ordinary pub owner. After her husband died, she made money by renting out furnished rooms to gentlemen. The rooms were near Vauxhall Bridge Road in a square that was once beautiful but is still in Belgravia."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

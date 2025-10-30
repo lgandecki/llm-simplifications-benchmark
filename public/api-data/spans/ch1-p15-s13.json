@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s13",
+    "originalHtml": "An awful panic spread through the whole building.",
+    "originalText": "An awful panic spread through the whole building.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "13"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Fear spread quickly through the entire building.",
+    "claude-sonnet-4.5": "A terrible panic spread through the entire building.",
+    "deepseek-r1t2-chimera": "A terrible panic started. It spread everywhere in the building.",
+    "gemini-2.5-flash": "Great panic spread throughout the building.",
+    "gemini-2.5-flash-preview-09-2025": "A terrible panic affected everyone in the building.",
+    "gemini-2.5-pro": "Panic spread through the whole building.",
+    "gemma-3-27b-it": "Everyone in the building became very scared.",
+    "glm-4.5-air": "Extreme panic spread through the entire building.",
+    "glm-4.6-exacto": "A terrible panic spread throughout the entire building.",
+    "gpt-5": "Everyone in the building panicked.",
+    "gpt-5-mini": "A terrible panic spread through the whole building.",
+    "gpt-oss-20b": "An awful panic spread through the whole building.",
+    "grok-4-fast": "A terrible panic spread through the entire building.",
+    "kimi-k2-0905-exacto": "Everyone in the building panicked.",
+    "llama-4-maverick": "Panic spread through the entire building.",
+    "minimax-m2": "A big panic spread through the building."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

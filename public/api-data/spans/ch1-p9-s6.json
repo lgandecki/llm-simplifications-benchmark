@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s6",
+    "originalHtml": "Such as they were, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped to look after them.",
+    "originalText": "Such as they were, her daughter Winnie helped to look after them.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped her mother take care of the apartments.",
+    "claude-sonnet-4.5": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped take care of them.",
+    "deepseek-r1t2-chimera": "However they were, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped care for them.",
+    "gemini-2.5-flash": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped to look after them, no matter what they were like.",
+    "gemini-2.5-flash-preview-09-2025": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped look after them.",
+    "gemini-2.5-pro": "Still, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped to take care of them.",
+    "gemma-3-27b-it": "She helped her mother <Winnie-Verloc>Winnie</Winnie-Verloc> take care of the rooms and the people staying in them.",
+    "glm-4.5-air": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped look after them, whatever they were like.",
+    "glm-4.6-exacto": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped to look after them.",
+    "gpt-5": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped look after them.",
+    "gpt-5-mini": "Even so, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped care for them.",
+    "gpt-oss-20b": "Even though they were difficult, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> looked after them.",
+    "grok-4-fast": "Whatever they were like, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped take care of them.",
+    "kimi-k2-0905-exacto": "Winnie helped take care of them, whoever they were.",
+    "llama-4-maverick": "Her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped take care of them.",
+    "minimax-m2": "Even though they weren't perfect, her daughter <Winnie-Verloc>Winnie</Winnie-Verloc> helped take care of them."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

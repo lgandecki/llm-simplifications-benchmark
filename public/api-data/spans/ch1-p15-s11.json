@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s11",
+    "originalHtml": "When he had reached the age of fourteen a friend of his late father, an agent for a foreign preserved milk firm, having given him an opening as office-boy, he was discovered one foggy afternoon, in his chief&apos;s absence, busy letting off fireworks on the staircase.",
+    "originalText": "When he had reached the age of fourteen a friend of his late father, an agent for a foreign preserved milk firm, having given him an opening as office-boy, he was discovered one foggy afternoon, in his chief's absence, busy letting off fireworks on the staircase.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "11"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "When <Stevie>Stevie</Stevie> was fourteen, a friend of his father's who worked for a milk company gave him a job as an office boy. One foggy afternoon, when his boss was away, he was caught setting off fireworks on the staircase.",
+    "claude-sonnet-4.5": "When he was fourteen, a friend of his late father gave him a job as an office-boy. The friend worked for a foreign milk company. One foggy afternoon, when his boss was away, he was caught setting off fireworks on the staircase.",
+    "deepseek-r1t2-chimera": "When he turned fourteen, his late father's friend got him a job as an office boy. This friend worked as an agent for a foreign company that sold preserved milk. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "gemini-2.5-flash": "When he was fourteen, a friend of his dead father, who worked for a foreign milk company, gave him a job as an office-boy. However, one foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "gemini-2.5-flash-preview-09-2025": "When he turned fourteen, a friend of his deceased father, an agent for a foreign preserved milk firm, hired him as an office-boy. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "gemini-2.5-pro": "When he was fourteen, a friend of his late father hired him as an office boy. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "gemma-3-27b-it": "When he turned fourteen, a friend of his father got him a job as an office boy. This friend worked for a company that sold preserved milk from another country. One foggy afternoon, while his boss was away, he was found setting off fireworks on the stairs.",
+    "glm-4.5-air": "At fourteen, his late father's friend at a foreign milk company got him a job as an office boy. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the stairs.",
+    "glm-4.6-exacto": "When he was fourteen, a friend of his late father gave him a job as an office-boy. The friend worked for a foreign preserved milk firm. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "gpt-5": "At fourteen, a friend of his late father, an agent for a foreign canned milk company, gave him a job as an office boy. One foggy afternoon, while his boss was away, someone found him setting off fireworks on the stairs.",
+    "gpt-5-mini": "When he turned fourteen, a friend of his late father who worked as an agent for a foreign canned milk company got him a job as an office boy. One foggy afternoon, while his boss was away, someone found him setting off fireworks on the staircase.",
+    "gpt-oss-20b": "When he turned 14, a friend of his dead father's, an agent from a foreign dairy firm, gave him a job as office boy. He was caught setting off fireworks on the staircase one foggy afternoon, while his boss was away.",
+    "grok-4-fast": "When he turned 14, a friend of his dead father gave him a job as an office boy. The friend worked for a company from another country that sold canned milk. One foggy afternoon, while his boss was away, someone found him setting off fireworks on the stairs.",
+    "kimi-k2-0905-exacto": "<Stevie> got his first job at fourteen through an old friend of his father. One foggy afternoon, while his boss was away, he was caught setting off fireworks on the staircase.",
+    "llama-4-maverick": "<Stevie>Stevie</Stevie> was fourteen when a friend of his late father got him a job as an office boy. One foggy afternoon, while his boss was out, he was caught letting off fireworks on the staircase.",
+    "minimax-m2": "When he turned fourteen, a friend of his dead father who worked for a foreign milk company got him a job as an office boy. But on a foggy afternoon when his boss was away, someone found him setting off fireworks on the stairs."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

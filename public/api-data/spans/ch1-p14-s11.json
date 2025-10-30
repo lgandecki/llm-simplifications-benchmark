@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p14-s11",
+    "originalHtml": "And in her heart of hearts she was not perhaps displeased that the Verlocs had no children.",
+    "originalText": "And in her heart of hearts she was not perhaps displeased that the Verlocs had no children.",
+    "chapterId": "1",
+    "paragraphId": "14",
+    "sentenceId": "11"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Deep down, she was probably glad that the Verlocs had no children.",
+    "claude-sonnet-4.5": "Deep down, she might have been glad that the Verlocs had no children.",
+    "deepseek-r1t2-chimera": "Deep down, she might have been glad that the Verlocs had no children.",
+    "gemini-2.5-flash": "And deep down, she was perhaps glad that the Verlocs had no children.",
+    "gemini-2.5-flash-preview-09-2025": "And deep down, she was glad that the Verlocs had no children.",
+    "gemini-2.5-pro": "Deep down, she was probably glad the Verlocs had no children.",
+    "gemma-3-27b-it": "She was also secretly glad that the Verlocs did not have any children.",
+    "glm-4.5-air": "Deep down, she might have been happy that the Verlocs had no children.",
+    "glm-4.6-exacto": "Deep down, she was not upset that the Verlocs had no children.",
+    "gpt-5": "Deep down, she may have been glad that the Verlocs had no children.",
+    "gpt-5-mini": "Deep down, she was a little glad that the Verlocs had no children.",
+    "gpt-oss-20b": "She didn't mind that the Verlocs had no children.",
+    "grok-4-fast": "Deep down, she was glad that the Verlocs had no children.",
+    "kimi-k2-0905-exacto": "Deep down, she was maybe glad the Verlocs had no kids.",
+    "llama-4-maverick": "Deep down, she was maybe even glad that the Verlocs didn't have kids.",
+    "minimax-m2": "Really, she was happy the Verlocs had no children."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

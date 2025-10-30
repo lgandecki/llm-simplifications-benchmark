@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p16-s6",
+    "originalHtml": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with blind love and docility in her household duties.",
+    "originalText": "He helped his sister with blind love and docility in her household duties.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with complete devotion and obedience in her household tasks.",
+    "claude-sonnet-4.5": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her housework. He was devoted to her and always did what she wanted.",
+    "deepseek-r1t2-chimera": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her household tasks. He did this out of total love and willingness.",
+    "gemini-2.5-flash": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her housework, showing complete love and obedience.",
+    "gemini-2.5-flash-preview-09-2025": "He lovingly and obediently helped <Winnie-Verloc>his sister</Winnie-Verloc> with her chores.",
+    "gemini-2.5-pro": "He lovingly and obediently helped <Winnie-Verloc>his sister</Winnie-Verloc> with the housework.",
+    "gemma-3-27b-it": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with the housework because he loved and obeyed her.",
+    "glm-4.5-air": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with household duties. He did this with unconditional love and obedience.",
+    "glm-4.6-exacto": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her housework. He did so with blind love and obedience.",
+    "gpt-5": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with household chores. He loved her and obeyed without question.",
+    "gpt-5-mini": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her household chores. He did it with unquestioning love and obedience.",
+    "gpt-oss-20b": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with tender love and gentle kindness in her home chores.",
+    "grok-4-fast": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with unquestioning love and obedience in her household tasks.",
+    "kimi-k2-0905-exacto": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with her chores. He loved her completely and did whatever she asked.",
+    "llama-4-maverick": "He helped <Winnie-Verloc>his sister</Winnie-Verloc> with household chores because he loved her and was very obedient.",
+    "minimax-m2": "He helped his sister with her housework with devoted love and obedience."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

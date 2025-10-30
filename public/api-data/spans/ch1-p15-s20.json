@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p15-s20",
+    "originalHtml": "After that altruistic exploit <Stevie>Stevie</Stevie> was put to help wash the dishes in the basement kitchen, and to black the boots of the gentlemen patronising the Belgravian mansion.",
+    "originalText": "After that altruistic exploit Stevie was put to help wash the dishes in the basement kitchen, and to black the boots of the gentlemen patronising the Belgravian mansion.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "20"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "After that, <Stevie>Stevie</Stevie> was given work in the basement kitchen. He had to wash dishes and polish the shoes of the wealthy men who visited the mansion.",
+    "claude-sonnet-4.5": "After that incident, <Stevie>Stevie</Stevie> had to wash dishes in the basement kitchen and polish the boots of the gentlemen staying at the mansion.",
+    "deepseek-r1t2-chimera": "After that kind act, <Stevie>Stevie</Stevie> had to help wash dishes in the basement kitchen. He also had to shine the boots of the gentlemen staying at the <Belgravian mansion>Belgravian mansion</Belgravian mansion>.",
+    "gemini-2.5-flash": "After that selfless act, <Stevie>Stevie</Stevie> had to wash dishes in the basement kitchen and shine the boots of the gentlemen staying at the large house in Belgravia.",
+    "gemini-2.5-flash-preview-09-2025": "After that strange incident, <Stevie>Stevie</Stevie> was sent to the basement kitchen to wash dishes and shine the boots of the men staying at the Belgravian mansion.",
+    "gemini-2.5-pro": "After that selfless act, <Stevie>Stevie</Stevie> was sent to wash dishes in the basement kitchen. He also had to polish the boots for the gentlemen staying at the Belgravian mansion.",
+    "gemma-3-27b-it": "After he set off the fireworks, <Stevie>Stevie</Stevie> had to wash dishes in the kitchen and shine shoes for the customers of the fancy house.",
+    "glm-4.5-air": "After his good deed, <Stevie>Stevie</Stevie> had to wash dishes in the basement kitchen and polish boots for gentlemen at the Belgravian mansion.",
+    "glm-4.6-exacto": null,
+    "gpt-5": "After that, <Stevie>Stevie</Stevie> had to help wash dishes in the basement kitchen. He also had to polish the boots of the gentlemen who visited the Belgravian mansion.",
+    "gpt-5-mini": "After that act, <Stevie>Stevie</Stevie> was made to help wash the dishes in the basement kitchen. He also had to polish the boots of the gentlemen who visited the Belgravian mansion.",
+    "gpt-oss-20b": "After that good act, <Stevie>Stevie</Stevie> was sent to wash dishes in the basement kitchen. He was also asked to polish the boots of the gentlemen at the Belgravian mansion.",
+    "grok-4-fast": "After that kind act, <Stevie>Stevie</Stevie> had to help wash dishes in the basement kitchen. He also had to polish the boots of the gentlemen who stayed at the Belgravian mansion.",
+    "kimi-k2-0905-exacto": "After that kind act, <Stevie>Stevie</Stevie> had to wash dishes in the basement kitchen. He also polished the boots of the gentlemen who visited the Belgravian mansion.",
+    "llama-4-maverick": "<Stevie>Stevie</Stevie> was then made to wash dishes in the basement kitchen and black the boots of the men who visited the Belgravian mansion.",
+    "minimax-m2": "After that good deed, <Stevie>Stevie</Stevie> was made to wash dishes in the basement kitchen and to polish the shoes of the rich men visiting the fancy house."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

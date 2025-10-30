@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s18",
+    "originalHtml": "It seems that two other office-boys in the building had worked upon his feelings by tales of injustice and oppression till they had wrought his compassion to the pitch of that frenzy.",
+    "originalText": "It seems that two other office-boys in the building had worked upon his feelings by tales of injustice and oppression till they had wrought his compassion to the pitch of that frenzy.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "18"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Two other office-boys in the building told him stories about unfair treatment. They upset him so much with these tales that he became overwhelmed and acted out in that wild way.",
+    "claude-sonnet-4.5": "Two other office-boys told him stories about unfair treatment. These stories made him so upset that he became very angry.",
+    "deepseek-r1t2-chimera": "It seems two other office-boys in the building influenced his feelings. They told him stories about unfair treatment and cruelty until he became very upset and angry.",
+    "gemini-2.5-flash": "It seems that two other office-boys in the building told him stories of injustice and oppression. These tales affected his feelings, making his compassion turn into a wild frenzy.",
+    "gemini-2.5-flash-preview-09-2025": "It seemed that two other office boys persuaded him by telling stories of unfairness. These tales roused his pity until he became completely frantic.",
+    "gemini-2.5-pro": "It seems that stories of injustice from two other office boys made him feel so compassionate that he went into a frenzy.",
+    "gemma-3-27b-it": "Two other office workers upset <Stevie>Stevie</Stevie> with stories of unfairness. They made him feel very sorry for someone, and he became extremely upset.",
+    "glm-4.5-air": "Two other office-boys told him stories about unfair treatment and harsh conditions. These stories upset him so much that he became extremely distressed.",
+    "glm-4.6-exacto": "It seems two other office-boys in the building had told him stories of injustice and oppression. They made him feel so much compassion that he became frenzied.",
+    "gpt-5": "It seems two other office boys in the building told him stories about unfairness and mistreatment. They stirred his feelings until his pity became a frenzy.",
+    "gpt-5-mini": "Apparently two other office-boys in the building told him stories of unfairness and cruelty. Those stories stirred him so much that his sympathy turned into a frenzy.",
+    "gpt-oss-20b": "It seems two other office boys in the building told him stories of unfairness and hardship, turning his compassion into a frenzy.",
+    "grok-4-fast": "Two other office boys in the building told him stories of injustice and oppression. These tales stirred his feelings. They made his compassion so strong that he reached a state of frenzy.",
+    "kimi-k2-0905-exacto": "Two other boys in the building told him stories of unfair treatment and cruelty. Their words filled him with pity until he was driven to madness.",
+    "llama-4-maverick": "Two other office boys told him stories about injustice and oppression. This made <Stevie>Stevie</Stevie> very upset.",
+    "minimax-m2": "Two other office-boys in the building told him stories about unfairness and cruelty until they made him very angry."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

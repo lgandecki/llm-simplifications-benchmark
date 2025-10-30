@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p12-s11",
+    "originalHtml": "She would have, he warned her, to be very nice to his political friends.",
+    "originalText": "She would have, he warned her, to be very nice to his political friends.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "11"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He warned her that she would need to be very nice to his political friends.",
+    "claude-sonnet-4.5": "He warned her that she would have to be very nice to his political friends.",
+    "deepseek-r1t2-chimera": "He warned her. She would need to be very nice to his political friends.",
+    "gemini-2.5-flash": "He warned her she needed to be very nice to his political friends.",
+    "gemini-2.5-flash-preview-09-2025": "He warned her that she would have to be very nice to his political friends.",
+    "gemini-2.5-pro": "He warned her that she needed to be very nice to his political friends.",
+    "gemma-3-27b-it": "He told her she would need to be friendly to his political friends.",
+    "glm-4.5-air": "He warned her that she must be friendly to his political friends.",
+    "glm-4.6-exacto": "He warned her that she must be very nice to his political friends.",
+    "gpt-5": "He warned her that she must be very nice to his political friends.",
+    "gpt-5-mini": "He warned her. She would have to be very nice to his political friends.",
+    "gpt-oss-20b": "He told her to be very kind to his political friends.",
+    "grok-4-fast": "He warned her that she would have to be very nice to his political friends.",
+    "kimi-k2-0905-exacto": "He told her she had to be kind to his political friends.",
+    "llama-4-maverick": "He warned her that she would have to be very nice to his political friends.",
+    "minimax-m2": "He warned her to be kind to his political friends."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

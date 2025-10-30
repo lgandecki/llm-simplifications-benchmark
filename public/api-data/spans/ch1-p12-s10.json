@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p12-s10",
+    "originalHtml": "His work was in a way political, he told <Winnie-Verloc>Winnie</Winnie-Verloc> once.",
+    "originalText": "His work was in a way political, he told Winnie once.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "10"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was political.",
+    "claude-sonnet-4.5": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was somewhat political.",
+    "deepseek-r1t2-chimera": "His work was somewhat political. He once told <Winnie-Verloc>Winnie</Winnie-Verloc> this.",
+    "gemini-2.5-flash": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> his work was somewhat political.",
+    "gemini-2.5-flash-preview-09-2025": "Once, he mentioned to <Winnie-Verloc>Winnie</Winnie-Verloc> that his work involved politics.",
+    "gemini-2.5-pro": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was somewhat political.",
+    "gemma-3-27b-it": "He told <Winnie-Verloc>Winnie</Winnie-Verloc> his work had something to do with politics.",
+    "glm-4.5-air": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was political.",
+    "glm-4.6-exacto": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was somewhat political.",
+    "gpt-5": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was kind of political.",
+    "gpt-5-mini": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was partly political.",
+    "gpt-oss-20b": "He said once that his job was somewhat political.",
+    "grok-4-fast": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his work was somewhat political.",
+    "kimi-k2-0905-exacto": "He once told <Winnie-Verloc>Winnie</Winnie-Verloc> that his job was political in some way.",
+    "llama-4-maverick": "<Winnie-Verloc>Winnie</Winnie-Verloc> once asked him what his work was about, and he said it was related to politics.",
+    "minimax-m2": "He told <Winnie-Verloc>Winnie</Winnie-Verloc> once that some of his work was political."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

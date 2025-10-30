@@ -1,0 +1,547 @@
+{
+  "span": {
+    "id": "ch1-p9-s14",
+    "originalHtml": "He breakfasted in bed, and remained wallowing there with an air of quiet enjoyment till noon every day&#x2014;and sometimes even to a later hour.",
+    "originalText": "He breakfasted in bed, and remained wallowing there with an air of quiet enjoyment till noon every day—and sometimes even to a later hour.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "14"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He ate breakfast in bed every day. He stayed there, relaxing comfortably, until noon or sometimes even later.",
+    "claude-sonnet-4.5": "He ate breakfast in bed. He stayed there enjoying himself until noon every day. Sometimes he stayed even later.",
+    "deepseek-r1t2-chimera": "He ate breakfast in bed. He would stay there comfortably, quietly enjoying himself until noon every day. Sometimes he stayed even later.",
+    "gemini-2.5-flash": "He ate breakfast in bed. He would then stay there, quietly enjoying himself, until noon daily, and sometimes even later.",
+    "gemini-2.5-flash-preview-09-2025": "He ate breakfast in bed and usually stayed there, enjoying himself quietly, until noon every day. Sometimes he stayed even later.",
+    "gemini-2.5-pro": "He ate breakfast in bed and would stay there enjoying himself until noon every day, and sometimes even later.",
+    "gemma-3-27b-it": "He ate breakfast in bed and stayed there enjoying himself until noon each day. Sometimes he stayed even later.",
+    "glm-4.5-air": null,
+    "glm-4.6-exacto": "He ate breakfast in bed. He stayed there happily until noon every day. Sometimes, he stayed even later.",
+    "gpt-5": "He ate breakfast in bed. He stayed there, enjoying himself quietly, until noon every day, sometimes even later.",
+    "gpt-5-mini": "He ate breakfast in bed. He stayed there, lounging with quiet pleasure until noon every day, and sometimes even later.",
+    "gpt-oss-20b": "He ate breakfast in bed and relaxed there until noon, sometimes even later.",
+    "grok-4-fast": "He ate breakfast in bed. He stayed in bed until noon each day. He lounged there with quiet enjoyment. Sometimes he stayed even later.",
+    "kimi-k2-0905-exacto": "He ate breakfast in bed and stayed there happily until noon. Some days he stayed even longer.",
+    "llama-4-maverick": "He had breakfast in bed and stayed there, looking happy, until noon or sometimes later.",
+    "minimax-m2": "He had breakfast in bed and stayed there enjoying it peacefully until noon every day—and sometimes even later."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    },
+    {
+      "spanId": "ch1-p9-s14",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:26:52"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 3408,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gpt-5-mini",
+      "modelB": "grok-4-fast",
+      "result": "draw",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gpt-5-mini",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3409,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "claude-haiku-4.5",
+      "result": "draw",
+      "keptModel": "minimax-m2",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3410,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "minimax-m2",
+      "canonicalA": "deepseek-r1t2-chimera",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3411,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3412,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3413,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3414,
+      "spanId": "ch1-p9-s14",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-pro",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3415,
+      "spanId": "ch1-p9-s14",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3416,
+      "spanId": "ch1-p9-s14",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3417,
+      "spanId": "ch1-p9-s14",
+      "modelA": "glm-4.6-exacto",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "glm-4.6-exacto",
+      "canonicalA": "glm-4.6-exacto",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3418,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gpt-5-mini",
+      "modelB": "minimax-m2",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gpt-5-mini",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3419,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gpt-5-mini",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3420,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gpt-5-mini",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3421,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gpt-5-mini",
+      "modelB": "glm-4.6-exacto",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "glm-4.6-exacto",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3422,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3423,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3424,
+      "spanId": "ch1-p9-s14",
+      "modelA": "minimax-m2",
+      "modelB": "glm-4.6-exacto",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "glm-4.6-exacto",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3425,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3426,
+      "spanId": "ch1-p9-s14",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "glm-4.6-exacto",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 10:26:52"
+    },
+    {
+      "id": 3427,
+      "spanId": "ch1-p9-s14",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "glm-4.6-exacto",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 10:26:52"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 9,
+      "losses": 2,
+      "draws": 3,
+      "tieGroupId": "minimax-m2"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 9,
+      "losses": 2,
+      "draws": 3,
+      "tieGroupId": "minimax-m2"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 9,
+      "losses": 2,
+      "draws": 3,
+      "tieGroupId": "minimax-m2"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 9,
+      "losses": 2,
+      "draws": 3,
+      "tieGroupId": "minimax-m2"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 2,
+      "losses": 9,
+      "draws": 3,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 2,
+      "losses": 9,
+      "draws": 3,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 2,
+      "losses": 9,
+      "draws": 3,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 2,
+      "losses": 9,
+      "draws": 3,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 6,
+      "losses": 6,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 6,
+      "losses": 6,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 6,
+      "losses": 6,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 0,
+      "losses": 13,
+      "draws": 1,
+      "tieGroupId": "glm-4.6-exacto"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "wins": 0,
+      "losses": 13,
+      "draws": 1,
+      "tieGroupId": "glm-4.6-exacto"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 1,
+      "tieGroupId": "gpt-5-mini"
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 1,
+      "tieGroupId": "gpt-5-mini"
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "gpt-5-mini",
+      "representative": "gpt-5-mini",
+      "models": [
+        "gpt-5-mini",
+        "grok-4-fast"
+      ]
+    },
+    {
+      "groupId": "minimax-m2",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash",
+        "minimax-m2"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash-preview-09-2025",
+      "representative": "gemini-2.5-flash-preview-09-2025",
+      "models": [
+        "gemini-2.5-flash-preview-09-2025",
+        "gpt-5",
+        "gpt-oss-20b"
+      ]
+    },
+    {
+      "groupId": "claude-sonnet-4.5",
+      "representative": "claude-sonnet-4.5",
+      "models": [
+        "claude-sonnet-4.5",
+        "gemini-2.5-pro",
+        "gemma-3-27b-it",
+        "kimi-k2-0905-exacto"
+      ]
+    },
+    {
+      "groupId": "glm-4.6-exacto",
+      "representative": "glm-4.6-exacto",
+      "models": [
+        "glm-4.6-exacto",
+        "llama-4-maverick"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "note": null
+}

@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p8-s1",
+    "originalHtml": "The evening visitors&#x2014;the men with collars turned up and soft hats rammed down&#x2014;nodded familiarly to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>, and with a muttered greeting, lifted up the flap at the end of the counter in order to pass into the back parlour, which gave access to a passage and to a steep flight of stairs.",
+    "originalText": "The evening visitors—the men with collars turned up and soft hats rammed down—nodded familiarly to Mrs. Verloc, and with a muttered greeting, lifted up the flap at the end of the counter in order to pass into the back parlour, which gave access to a passage and to a steep flight of stairs.",
+    "chapterId": "1",
+    "paragraphId": "8",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The men who visited in the evenings wore turned-up collars and pulled-down soft hats. They nodded in a familiar way to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and greeted her quietly. Then they lifted the flap at the end of the counter to go into the back room. From there, they could reach a passage and a steep staircase.",
+    "claude-sonnet-4.5": "The evening visitors wore their collars turned up and their soft hats pulled down low. They nodded in a friendly way to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and muttered a greeting. Then they lifted the flap at the end of the counter. They passed into the back parlour. From there, they could reach a passage and a steep staircase.",
+    "deepseek-r1t2-chimera": "The men visiting in the evening had their collars turned up and hats pressed down. They gave a familiar nod to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. Then, they mumbled a greeting and lifted the counter's flap to go into the back room. That room led to a hallway and a steep staircase.",
+    "gemini-2.5-flash": "The evening visitors were men with their collars turned up and hats pulled low. They gave <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> a familiar nod and a quiet greeting. Then they lifted the counter flap to go into the back room. This room led to a passage and some steep stairs.",
+    "gemini-2.5-flash-preview-09-2025": "The evening visitors—men with raised collars and hats pulled low—nodded in a familiar way to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. They muttered a greeting, lifted the counter flap, and went into the back parlour. This parlour led to a passage and a steep flight of stairs.",
+    "gemini-2.5-pro": "The evening visitors were men with their collars turned up and their hats pulled down. They gave <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> a familiar nod and a quiet greeting. Then they lifted the flap at the counter to go into the back room, which led to a hallway and steep stairs.",
+    "gemma-3-27b-it": "People came to visit in the evening. They wore their coats up and soft hats pulled low. They nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and said hello quietly. Then they went through an opening in the counter to the back room. From there, they could go down a steep set of stairs.",
+    "glm-4.5-air": "The evening visitors, men with collars turned up and soft hats pushed down, nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. They muttered a greeting and lifted the flap at the counter's end. The flap led to the back parlour, which had a passage and a steep flight of stairs.",
+    "glm-4.6-exacto": "The evening visitors had their collars turned up and soft hats pushed down. They nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and said a quiet hello. They lifted the flap at the end of the counter to go into the back room. From there, they could reach a passage and a steep set of stairs.",
+    "gpt-5": "In the evening, men with collars up and soft hats pulled low nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. They muttered a greeting and lifted the counter flap. They went into the back room, which led to a hallway and a steep staircase.",
+    "gpt-5-mini": "The evening visitors, men with turned-up collars and low soft hats, nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. They muttered a greeting and lifted the flap at the end of the counter. They went into the back parlour. The parlour led to a passage and a steep flight of stairs.",
+    "gpt-oss-20b": "The evening visitors were men with tall collars and soft hats. They nodded at <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and said a soft greeting. They lifted the flap at the end of the counter to enter the back parlour. From there they could walk down a hallway and climb a steep staircase.",
+    "grok-4-fast": "In the evening, men visited the shop. They wore collars turned up and soft hats pushed down. They nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> like old friends. They gave a quiet greeting. Then they lifted the flap at the end of the counter. This let them enter the back room. The back room led to a hallway and a steep set of stairs.",
+    "kimi-k2-0905-exacto": "Men came in the evening. They wore collars turned up and soft hats pulled low. They nodded at <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and said hello quietly. Then they lifted the flap at the counter and went into the back room to reach the stairs.",
+    "llama-4-maverick": "The visitors came in the evening. They nodded to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and went into the back room.",
+    "minimax-m2": "The evening visitors—men with collars turned up and hats pulled down—nodded in a friendly way to <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc>. They said hello quietly and lifted the flap at the end of the counter. Then they went into the back room, which led to a hallway and steep stairs."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

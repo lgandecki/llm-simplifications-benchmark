@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s2",
+    "originalHtml": "He was delicate and, in a frail way, good-looking too, except for the vacant droop of his lower lip.",
+    "originalText": "He was delicate and, in a frail way, good-looking too, except for the vacant droop of his lower lip.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He was delicate and thin. He was good-looking in a fragile way. But his lower lip drooped and looked empty, which didn't help his appearance.",
+    "claude-sonnet-4.5": "He was delicate and good-looking in a fragile way. The only problem was his lower lip, which hung open and made him look blank.",
+    "deepseek-r1t2-chimera": "He was delicate and good-looking in a fragile way. But his lower lip drooped blankly.",
+    "gemini-2.5-flash": "He was delicate and handsome, but his lower lip drooped, making him look blank.",
+    "gemini-2.5-flash-preview-09-2025": "He was delicate and fragilely good-looking. However, his lower lip drooped blankly.",
+    "gemini-2.5-pro": "He was fragile and good-looking, except for his lower lip, which hung open and gave him a blank look.",
+    "gemma-3-27b-it": "He was thin and somewhat handsome. However, his lower lip often drooped, giving him a blank expression.",
+    "glm-4.5-air": "He was delicate and attractive, but in a fragile way. His lower lip had a loose, empty droop.",
+    "glm-4.6-exacto": "He was delicate and good-looking in a frail way. However, his lower lip drooped in a vacant way.",
+    "gpt-5": "He was delicate and looked good in a fragile way. But his lower lip hung slack.",
+    "gpt-5-mini": "He looked delicate and somewhat attractive. His lower lip drooped and looked blank.",
+    "gpt-oss-20b": "He was fragile and looked somewhat attractive, except for the drooping blank area of his lower lip.",
+    "grok-4-fast": "He was delicate. He was also good-looking, but in a frail way. His lower lip drooped vacantly.",
+    "kimi-k2-0905-exacto": "He was thin and kind of cute, but his lower lip hung open in a blank way.",
+    "llama-4-maverick": "He was a delicate and somewhat handsome boy, but his lower lip hung loosely in a vacant way.",
+    "minimax-m2": "He was weak and fragile, but he was attractive except that his lower lip hung down in an empty way."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

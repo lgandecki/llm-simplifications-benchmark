@@ -9,6 +9,7 @@ import { SpanStatsTable } from "./components/SpanStatsTable";
 import { TieGroupList } from "./components/TieGroupList";
 import { useAppStore } from "./store/useAppStore";
 import { normalizeImportPayload, type ImportPayload } from "./utils/rankingImport";
+import { BOOK_READER_BASE, READONLY_MODE } from "./config";
 
 const useSpanDetailData = () => {
   const selectedSpanId = useAppStore((state) => state.selectedSpanId);
@@ -56,7 +57,15 @@ function SpanDetailView() {
   const [rankingPayload, setRankingPayload] = useState<ImportPayload | null>(null);
   const [noteDraft, setNoteDraft] = useState("");
   const [noteStatus, setNoteStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
-  const noteDirty = useMemo(() => noteDraft !== (detail?.note ?? ""), [noteDraft, detail?.note]);
+  const currentNoteValue = detail?.note ?? "";
+  const noteDirty = useMemo(() => noteDraft !== currentNoteValue, [noteDraft, currentNoteValue]);
+  const shouldShowNoteSection = READONLY_MODE ? currentNoteValue.trim().length > 0 : true;
+  const bookHref = useMemo(() => {
+    if (!detail?.span.chapterId || !detail.span.paragraphId) {
+      return undefined;
+    }
+    return `${BOOK_READER_BASE}#${detail.span.chapterId}-${detail.span.paragraphId}`;
+  }, [detail?.span.chapterId, detail?.span.paragraphId]);
 
   useEffect(() => {
     setCopyState("idle");
@@ -66,6 +75,9 @@ function SpanDetailView() {
     setImportLoading(false);
     setRankingPayload(null);
     setNoteStatus("idle");
+    if (READONLY_MODE) {
+      setImportOpen(false);
+    }
   }, [selectedSpanId]);
 
   useEffect(() => {
@@ -181,6 +193,9 @@ function SpanDetailView() {
       if (!detail) {
         throw new Error("No span detail loaded");
       }
+      if (READONLY_MODE) {
+        throw new Error("Read-only snapshot mode does not allow ranking changes");
+      }
       const updatedDetail = await submitSpanRanking(detail.span.id, payload);
       setSpanDetail(updatedDetail);
       setRankingPayload(payload);
@@ -192,6 +207,10 @@ function SpanDetailView() {
 
   const handleSaveNote = async () => {
     if (!detail) {
+      return;
+    }
+    if (READONLY_MODE) {
+      setNoteStatus("idle");
       return;
     }
     try {
@@ -207,6 +226,10 @@ function SpanDetailView() {
   };
 
   const handleApplyImport = async () => {
+    if (READONLY_MODE) {
+      setImportError("Read-only snapshot mode does not allow imports");
+      return;
+    }
     try {
       setImportLoading(true);
       setImportError(null);
@@ -248,7 +271,17 @@ function SpanDetailView() {
     result: "a" | "b" | "draw";
     keptModel?: string;
   }) => {
+    if (READONLY_MODE) {
+      return;
+    }
     await recordComparison({ spanId: selectedSpanId, modelA, modelB, result, keptModel });
+  };
+
+  const handleOpenInBook = () => {
+    if (!bookHref) {
+      return;
+    }
+    window.open(bookHref, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -262,6 +295,9 @@ function SpanDetailView() {
           />
         </div>
         <div className="span-header-actions">
+          <button type="button" className="secondary book-button" onClick={handleOpenInBook} disabled={!bookHref}>
+            Open in book
+          </button>
           <button
             type="button"
             className={`secondary copy-button${copyState === "copied" ? " copied" : ""}${copyState === "error" ? " error" : ""}`}
@@ -269,7 +305,7 @@ function SpanDetailView() {
           >
             {copyState === "copied" ? "Copied!" : copyState === "error" ? "Copy failed" : "Copy prompt"}
           </button>
-          <button
+          {!READONLY_MODE && (<button
             type="button"
             className={`secondary copy-button${resultsCopyState === "copied" ? " copied" : ""}${resultsCopyState === "error" ? " error" : ""}`}
             onClick={() => void handleCopyResultsPrompt()}
@@ -280,41 +316,52 @@ function SpanDetailView() {
               : resultsCopyState === "error"
                 ? "Copy failed"
                 : "Copy results prompt"}
-          </button>
-          <button
-            type="button"
-            className="secondary import-button"
-            onClick={() => {
-              setImportOpen(true);
-              setImportError(null);
-            }}
-          >
-            Paste results
-          </button>
+          </button>)}
+          {!READONLY_MODE && (
+            <button
+              type="button"
+              className="secondary import-button"
+              onClick={() => {
+                setImportOpen(true);
+                setImportError(null);
+              }}
+            >
+              Paste results
+            </button>
+          )}
         </div>
       </header>
+      {READONLY_MODE && <div className="readonly-banner">Read-only snapshot: editing is disabled.</div>}
       {spanError && <div className="error-text">{spanError}</div>}
-      <section className="span-note-section">
-        <div className="span-note-header">
-          <h3>Ranking Note</h3>
-          <button
-            type="button"
-            className="secondary"
-            onClick={() => void handleSaveNote()}
-            disabled={!noteDirty || noteStatus === "saving"}
-          >
-            {noteStatus === "saving" ? "Saving…" : noteStatus === "saved" ? "Saved" : "Save note"}
-          </button>
-        </div>
-        <textarea
-          className="span-note-textarea"
-          value={noteDraft}
-          onChange={(event) => setNoteDraft(event.target.value)}
-          placeholder="Add context about how you ranked this sentence…"
-          rows={4}
-        />
-        {noteStatus === "error" && <div className="error-text">Failed to save note. Try again.</div>}
-      </section>
+      {shouldShowNoteSection && (
+        <section className="span-note-section">
+          <div className="span-note-header">
+            <h3>Ranking Note</h3>
+            <button
+              type="button"
+              className="secondary"
+              onClick={() => void handleSaveNote()}
+              disabled={READONLY_MODE || !noteDirty || noteStatus === "saving"}
+            >
+              {noteStatus === "saving" ? "Saving…" : noteStatus === "saved" ? "Saved" : "Save note"}
+            </button>
+          </div>
+          <textarea
+            className="span-note-textarea"
+            value={noteDraft}
+            onChange={(event) => {
+              if (READONLY_MODE) {
+                return;
+              }
+              setNoteDraft(event.target.value);
+            }}
+            placeholder="Add context about how you ranked this sentence…"
+            readOnly={READONLY_MODE}
+            rows={4}
+          />
+          {noteStatus === "error" && <div className="error-text">Failed to save note. Try again.</div>}
+        </section>
+      )}
       <section className="ranking-board-section">
         <RankingBoard
           spanId={detail.span.id}
@@ -324,11 +371,16 @@ function SpanDetailView() {
           tieGroups={detail.tieGroups}
           statsByModel={detail.statsByModel}
           onApplyPayload={applyImportPayload}
-          disabled={loading}
-          onRankingChange={setRankingPayload}
+          disabled={loading || READONLY_MODE}
+          onRankingChange={READONLY_MODE ? undefined : setRankingPayload}
         />
       </section>
-      {detail.goodModels.length >= 2 && detail.outstandingPairs.length > 0 && (
+      {READONLY_MODE && (
+        <p className="readonly-note">
+          Rankings, comparisons, and notes are locked in this published snapshot.
+        </p>
+      )}
+      {!READONLY_MODE && detail.goodModels.length >= 2 && detail.outstandingPairs.length > 0 && (
         <ComparisonPanel spanId={detail.span.id} detail={detail} onSubmit={handleComparison} />
       )}
       <TieGroupList tieGroups={detail.tieGroups} />
@@ -336,7 +388,7 @@ function SpanDetailView() {
         <h3>Span Scores</h3>
         <SpanStatsTable statsByModel={detail.statsByModel} models={detail.models} />
       </section>
-      {importOpen && (
+      {importOpen && !READONLY_MODE && (
         <div className="import-dialog-backdrop">
           <div className="import-dialog">
             <h3>Paste evaluation JSON</h3>

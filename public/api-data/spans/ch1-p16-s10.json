@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p16-s10",
+    "originalHtml": "Through the open door of the parlour at the back of the shop <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, glanced at him from time to time with maternal vigilance.",
+    "originalText": "Through the open door of the parlour at the back of the shop Winnie, his sister, glanced at him from time to time with maternal vigilance.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "10"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "From the open parlour door at the back of the shop, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, watched him now and then. She kept an eye on him like a caring mother would.",
+    "claude-sonnet-4.5": "Through the open door, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, glanced at him from time to time with motherly care.",
+    "deepseek-r1t2-chimera": "Through the open door of the living room at the back of the shop, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, often glanced at him. She watched with a mother's care.",
+    "gemini-2.5-flash": "From the open door of the back parlor, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, often watched him with motherly care.",
+    "gemini-2.5-flash-preview-09-2025": "<Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, often glanced at him with motherly care through the open door of the parlour behind the shop.",
+    "gemini-2.5-pro": "<Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, sometimes glanced at him through the open door of the back room, watching him like a mother.",
+    "gemma-3-27b-it": "<Winnie-Verloc>Winnie</Winnie-Verloc> sometimes looked at him from the doorway, watching him like a mother.",
+    "glm-4.5-air": "Through the open door of the front room at the back of the shop, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, watched him now and then, like a mother.",
+    "glm-4.6-exacto": "The parlour door at the back of the shop was open. <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, sometimes glanced at him with a mother's watchfulness.",
+    "gpt-5": "<Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, looked at him now and then with motherly care through the open parlour door at the back of the shop.",
+    "gpt-5-mini": "The door of the back parlour was open. <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, looked at him now and then with motherly care.",
+    "gpt-oss-20b": "<Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, looked at him from time to time through the open parlour door, watching him with a motherly care.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "<Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, looked into the back room from the shop. She watched him like a careful mother.",
+    "llama-4-maverick": "<Winnie-Verloc>Winnie</Winnie-Verloc> looked at him from the parlour doorway every now and then, watching over him like a mother.",
+    "minimax-m2": "From the open doorway of the back room, <Winnie-Verloc>Winnie</Winnie-Verloc>, <Winnie-Verloc>his sister</Winnie-Verloc>, looked at him sometimes with motherly care."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

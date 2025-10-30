@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s8",
+    "originalHtml": "When startled by anything perplexing he used to squint horribly.",
+    "originalText": "When startled by anything perplexing he used to squint horribly.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "8"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "When something confused him, he would squint badly.",
+    "claude-sonnet-4.5": "He squinted badly when something confused or startled him.",
+    "deepseek-r1t2-chimera": "When something confusing startled him, he would squint tightly.",
+    "gemini-2.5-flash": "When something confusing surprised him, he would squint terribly.",
+    "gemini-2.5-flash-preview-09-2025": "When something confusing startled him, he would squint horribly.",
+    "gemini-2.5-pro": "He would squint badly when he was startled by something confusing.",
+    "gemma-3-27b-it": "He would squint badly when something confused him.",
+    "glm-4.5-air": "When something confusing startled him, he used to squint badly.",
+    "glm-4.6-exacto": "He would squint badly when something confusing surprised him.",
+    "gpt-5": "When something confused him, he would squint badly.",
+    "gpt-5-mini": "If something confused him, he would squint badly.",
+    "gpt-oss-20b": "When he was startled by something confusing, he squinted a lot.",
+    "grok-4-fast": "When something confusing startled him, he would squint badly.",
+    "kimi-k2-0905-exacto": "When something confused him, he would squint a lot.",
+    "llama-4-maverick": "When something confused him, he would squint badly.",
+    "minimax-m2": "When confused by something, he would squint badly."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

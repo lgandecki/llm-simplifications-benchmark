@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s7",
+    "originalHtml": "Traces of the French descent which <Winnies-mother>the widow</Winnies-mother> boasted of were apparent in <Winnie-Verloc>Winnie</Winnie-Verloc> too.",
+    "originalText": "Traces of the French descent which the widow boasted of were apparent in Winnie too.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "7"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "You could see the French heritage that <Winnies-mother>the widow</Winnies-mother> claimed in <Winnie-Verloc>Winnie</Winnie-Verloc> as well.",
+    "claude-sonnet-4.5": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of the French heritage that <Winnies-mother>the widow</Winnies-mother> was proud of.",
+    "deepseek-r1t2-chimera": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of the French background that <Winnies-mother>the widow</Winnies-mother> often talked about.",
+    "gemini-2.5-flash": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of the French heritage that <Winnies-mother>the widow</Winnies-mother> was proud of.",
+    "gemini-2.5-flash-preview-09-2025": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed traces of the French ancestry <Winnies-mother>the widow</Winnies-mother> often talked about.",
+    "gemini-2.5-pro": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of the French background that <Winnies-mother>the widow</Winnies-mother> bragged about.",
+    "gemma-3-27b-it": "You could also see signs of French ancestry in Winnie, just like her mother said she had.",
+    "glm-4.5-air": "<Winnies-mother>The widow</Winnies-mother> boasted about having French descent. <Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of it.",
+    "glm-4.6-exacto": "<Winnies-mother>The widow</Winnies-mother> said she was French. <Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of this French background.",
+    "gpt-5": "<Winnies-mother>the widow</Winnies-mother> said she had French roots. You could see it in <Winnie-Verloc>Winnie</Winnie-Verloc> too.",
+    "gpt-5-mini": "<Winnies-mother>the widow</Winnies-mother> claimed French descent. <Winnie-Verloc>Winnie</Winnie-Verloc> also showed some signs of it.",
+    "gpt-oss-20b": "Traces of the French background that the widow claimed appeared in Winnie too.",
+    "grok-4-fast": "You could see signs of the French ancestry that <Winnies-mother>the widow</Winnies-mother> boasted about in <Winnie-Verloc>Winnie</Winnie-Verloc> too.",
+    "kimi-k2-0905-exacto": "<Winnies-mother>The widow</Winnies-mother> said she was partly French, and <Winnie-Verloc>Winnie</Winnie-Verloc> looked a bit French too.",
+    "llama-4-maverick": "<Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of being French, something her mother <Winnies-mother>the widow</Winnies-mother> was proud of.",
+    "minimax-m2": "Like her mother <Winnies-mother>the widow</Winnies-mother>, <Winnie-Verloc>Winnie</Winnie-Verloc> also showed signs of French ancestry."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

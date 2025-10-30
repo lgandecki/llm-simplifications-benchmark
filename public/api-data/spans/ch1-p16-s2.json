@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p16-s2",
+    "originalHtml": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> gathered everything as it came to his broad, good-natured breast.",
+    "originalText": "Mr. Verloc gathered everything as it came to his broad, good-natured breast.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> accepted everything that came his way with kindness.",
+    "claude-sonnet-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> accepted everything that came his way with a kind and generous attitude.",
+    "deepseek-r1t2-chimera": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> gathered everything that came his way with his open, kind arms.",
+    "gemini-2.5-flash": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> simply accepted everything that came his way.",
+    "gemini-2.5-flash-preview-09-2025": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> kindly accepted everything.",
+    "gemini-2.5-pro": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was good-natured and accepted everything that came his way.",
+    "gemma-3-27b-it": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> took in everything easily and kindly.",
+    "glm-4.5-air": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> collected everything that came his way.",
+    "glm-4.6-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> accepted everything with his kind and open heart.",
+    "gpt-5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> accepted everything with a kind, open heart.",
+    "gpt-5-mini": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> took in everything that came his way with his big, kind heart.",
+    "gpt-oss-20b": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> gathered all the items on his wide, kind chest.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> took everything to heart.",
+    "llama-4-maverick": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> took everything to heart.",
+    "minimax-m2": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> collected everything as things came to him."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

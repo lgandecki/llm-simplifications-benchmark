@@ -1,0 +1,668 @@
+{
+  "span": {
+    "id": "ch1-p8-s2",
+    "originalHtml": "The door of the shop was the only means of entrance to the house in which <Mr-Verloc>Mr. Verloc</Mr-Verloc> carried on his business of a seller of shady wares, exercised his vocation of a protector of society, and cultivated his domestic virtues.",
+    "originalText": "The door of the shop was the only means of entrance to the house in which Mr. Verloc carried on his business of a seller of shady wares, exercised his vocation of a protector of society, and cultivated his domestic virtues.",
+    "chapterId": "1",
+    "paragraphId": "8",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The shop door was the only way into the house where <Mr-Verloc>Mr. Verloc</Mr-Verloc> lived and worked. He sold suspicious goods. He claimed to protect society. He also took care of his family.",
+    "claude-sonnet-4.5": "The shop door was the only way to enter the house. <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold questionable goods there. He also worked as a secret agent. And he lived there with his family.",
+    "deepseek-r1t2-chimera": "The shop door was the only way into the house. Inside, <Mr-Verloc>Mr. Verloc</Mr-Verloc> ran his business selling shady items. He also worked as a protector of society and focused on his family life.",
+    "gemini-2.5-flash": "The shop door was the only way into the house. This was where <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold illegal items, worked as a protector of society, and managed his personal life.",
+    "gemini-2.5-flash-preview-09-2025": "The shop door was the only way into the house where <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold dubious goods, worked as a supposed protector of society, and focused on his home life.",
+    "gemini-2.5-pro": "The only way into the house was through the shop door. In this house, <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold shady items, worked as a protector of society, and had his family life.",
+    "gemma-3-27b-it": "The shop door was the only way to enter the house where <Mr-Verloc>Mr. Verloc</Mr-Verloc> worked. He sold questionable items, pretended to protect people, and tried to be a good husband and father.",
+    "glm-4.5-air": "The shop door was the only way into the house. In this house, <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold questionable goods, protected society, and tried to be a good family man.",
+    "glm-4.6-exacto": "The shop door was the only way to enter the house. <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold shady items there. He also worked to protect society and practiced his good habits at home.",
+    "gpt-5": "The shop door was the only way into the house. There, <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold shady goods, worked as a protector of society, and cared for his home life.",
+    "gpt-5-mini": "The shop door was the only entrance to the house. In that house, <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold shady goods, acted as a protector of society, and kept up his home duties.",
+    "gpt-oss-20b": "The shop's door was the only way into the house where <Mr-Verloc>Mr. Verloc</Mr-Verloc> ran his business selling questionable items, worked to protect the community, and maintained his household duties.",
+    "grok-4-fast": "The shop door was the only way into the house. In this house, <Mr-Verloc>Mr. Verloc</Mr-Verloc> ran a business selling questionable goods. He worked as a protector of society. He also took care of his home life.",
+    "kimi-k2-0905-exacto": "The shop door was the only way into the house. <Mr-Verloc>Mr. Verloc</Mr-Verloc> sold shady goods, claimed to protect society, and lived a quiet family life there.",
+    "llama-4-maverick": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> ran a shop that sold questionable goods and worked to protect society. The shop door was the only way into his home and business.",
+    "minimax-m2": "The shop door was the only way into the house. Inside, <Mr-Verloc>Mr. Verloc</Mr-Verloc> ran his business selling bad goods, worked as some kind of protector, and took care of his family."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gemini-2.5-flash",
+      "rating": 1,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "llama-4-maverick",
+      "rating": 1,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p8-s2",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 2313,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2314,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2315,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2316,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2317,
+      "spanId": "ch1-p8-s2",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "claude-sonnet-4.5",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2318,
+      "spanId": "ch1-p8-s2",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2319,
+      "spanId": "ch1-p8-s2",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "grok-4-fast",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2320,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2321,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2322,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "gemini-2.5-pro",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2323,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "minimax-m2",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gpt-5-mini",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2324,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2325,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2326,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2327,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gpt-5-mini",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "gpt-5-mini",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2328,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "minimax-m2",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2329,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2330,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2331,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2332,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2333,
+      "spanId": "ch1-p8-s2",
+      "modelA": "minimax-m2",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2334,
+      "spanId": "ch1-p8-s2",
+      "modelA": "minimax-m2",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2335,
+      "spanId": "ch1-p8-s2",
+      "modelA": "minimax-m2",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2336,
+      "spanId": "ch1-p8-s2",
+      "modelA": "minimax-m2",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2337,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2338,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2339,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2340,
+      "spanId": "ch1-p8-s2",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2341,
+      "spanId": "ch1-p8-s2",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2342,
+      "spanId": "ch1-p8-s2",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 09:53:40"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 4,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 4,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 4,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "wins": 4,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 1,
+      "wins": 0,
+      "losses": 14,
+      "draws": 1,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 1,
+      "wins": 0,
+      "losses": 14,
+      "draws": 1,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 8,
+      "losses": 6,
+      "draws": 1,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 8,
+      "losses": 6,
+      "draws": 1,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 2,
+      "losses": 12,
+      "draws": 1,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 2,
+      "losses": 12,
+      "draws": 1,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 15,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 10,
+      "losses": 5,
+      "draws": 0
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "gemini-2.5-pro",
+      "representative": "gemini-2.5-pro",
+      "models": [
+        "gemini-2.5-pro",
+        "glm-4.5-air",
+        "gpt-5",
+        "kimi-k2-0905-exacto"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash-preview-09-2025",
+      "representative": "gemini-2.5-flash-preview-09-2025",
+      "models": [
+        "gemini-2.5-flash-preview-09-2025",
+        "gpt-oss-20b"
+      ]
+    },
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "claude-sonnet-4.5",
+        "deepseek-r1t2-chimera",
+        "grok-4-fast"
+      ]
+    },
+    {
+      "groupId": "gemma-3-27b-it",
+      "representative": "gemma-3-27b-it",
+      "models": [
+        "gemma-3-27b-it",
+        "glm-4.6-exacto"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash",
+      "representative": "gemini-2.5-flash",
+      "models": [
+        "gemini-2.5-flash",
+        "llama-4-maverick"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "minimax-m2"
+  ],
+  "note": null
+}

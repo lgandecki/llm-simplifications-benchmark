@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p6-s2",
+    "originalHtml": "His eyes were naturally heavy; he had an air of having wallowed, fully dressed, all day on an unmade bed.",
+    "originalText": "His eyes were naturally heavy; he had an air of having wallowed, fully dressed, all day on an unmade bed.",
+    "chapterId": "1",
+    "paragraphId": "6",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He had naturally droopy eyes. He looked like he had spent the whole day lying on an unmade bed, still wearing all his clothes.",
+    "claude-sonnet-4.5": "His eyes were heavy. He looked like he had been lying fully dressed on an unmade bed all day.",
+    "deepseek-r1t2-chimera": "His eyes always looked tired. He seemed like he had laid in his clothes all day on a messy bed.",
+    "gemini-2.5-flash": "His eyes were naturally heavy. He looked as if he had spent the whole day lying fully dressed on an unmade bed.",
+    "gemini-2.5-flash-preview-09-2025": "His eyes looked heavy. He seemed to have spent the whole day rolling around on a messy bed without taking off his clothes.",
+    "gemini-2.5-pro": "His eyes were naturally heavy. He looked like he had spent all day lying on a messy bed in his clothes.",
+    "gemma-3-27b-it": "He looked tired, and seemed like he had been lying down all day, still dressed. ",
+    "glm-4.5-air": "His eyes were heavy. He looked as if he had spent the whole day lounging on an unmade bed without changing his clothes.",
+    "glm-4.6-exacto": "His eyes looked heavy. He seemed as if he had been lying on an unmade bed all day with his clothes on.",
+    "gpt-5": "His eyes naturally looked heavy. He looked as if he had spent all day lying on an unmade bed, still dressed.",
+    "gpt-5-mini": "His eyes were heavy. He seemed to have spent the whole day lying fully dressed on an unmade bed.",
+    "gpt-oss-20b": "His eyes looked tired. He seemed to have spent the whole day in his clothes lying on an unmade bed.",
+    "grok-4-fast": "His eyes were heavy by nature. He looked like he had spent the whole day rolling around on a messy bed. He was fully dressed.",
+    "kimi-k2-0905-exacto": "He looked sleepy, as if he'd spent the whole day lying on an unmade bed without changing clothes.",
+    "llama-4-maverick": "His eyes looked heavy. He seemed like he had been lying on an unmade bed all day, still fully dressed.",
+    "minimax-m2": "His eyes looked tired. He seemed like he'd been lying around all day on a messy bed, still wearing his clothes."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

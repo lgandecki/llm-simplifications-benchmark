@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s16",
+    "originalHtml": "He left it late, and returned to it early&#x2014;as early as three or four in the morning; and on waking up at ten addressed <Winnie-Verloc>Winnie</Winnie-Verloc>, bringing in the breakfast tray, with jocular, exhausted civility, in the hoarse, failing tones of a man who had been talking vehemently for many hours together.",
+    "originalText": "He left it late, and returned to it early—as early as three or four in the morning; and on waking up at ten addressed Winnie, bringing in the breakfast tray, with jocular, exhausted civility, in the hoarse, failing tones of a man who had been talking vehemently for many hours together.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "16"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He left late and returned early—as early as three or four in the morning. When he woke up at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought in his breakfast. He was joking but tired, and his voice was hoarse and weak from talking hard for hours.",
+    "claude-sonnet-4.5": "He left late and came back very early—at three or four in the morning. When he woke up at ten, <Winnie-Verloc>Winnie</Winnie-Verloc> brought him breakfast. He spoke to her in a joking but tired way. His voice was hoarse and weak, like someone who had been talking loudly for many hours.",
+    "deepseek-r1t2-chimera": "He left late at night and returned very early, around three or four in the morning. When he woke up at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought in his breakfast. He sounded hoarse and weak, like a man who had been talking nonstop for hours. He was tired but polite and made jokes.",
+    "gemini-2.5-flash": "He went to bed late and came home early, sometimes as early as three or four in the morning. When he woke up at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought his breakfast. He was playfully polite but sounded very tired. His voice was rough and weak, like someone who had talked a lot for many hours.",
+    "gemini-2.5-flash-preview-09-2025": "He stayed out late, sometimes returning as early as three or four in the morning. When he woke up at ten, <Winnie-Verloc>Winnie</Winnie-Verloc> brought him breakfast. He spoke to her with tired, joking politeness. His voice was hoarse and weak, sounding like a man who had been talking loudly for many hours.",
+    "gemini-2.5-pro": "He left late and came back very early, around three or four in the morning. When he woke up at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought in his breakfast. He tried to be polite and funny, but he was exhausted. His voice was hoarse and weak, like someone who had been talking for many hours.",
+    "gemma-3-27b-it": "He often came home very late and woke up early—sometimes around 3 or 4 AM. When he woke up around 10 AM, he greeted <Winnie-Verloc>Winnie</Winnie-Verloc> with a joking, tired politeness. His voice was rough because he had been talking for many hours.",
+    "glm-4.5-air": "He left late and came home early, sometimes as early as three or four in the morning. When he woke up at ten, <Winnie-Verloc>Winnie</Winnie-Verloc> brought in his breakfast tray. He greeted her with tired but polite jokes, speaking in a hoarse, weak voice as if he had been talking for hours.",
+    "glm-4.6-exacto": "He left late and came back early. Sometimes he returned as early as three or four in the morning. When he woke up at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought his breakfast. He was tired but polite, and his voice was hoarse and weak from talking for hours.",
+    "gpt-5": "He stayed out late. He came back very early, around three or four in the morning. When he woke at ten, he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc>, who brought the breakfast tray, with tired, joking politeness. His voice was hoarse and weak, like a man who had talked for many hours.",
+    "gpt-5-mini": "He left it late and came back very early, sometimes at three or four in the morning. When he woke at ten he spoke to <Winnie-Verloc>Winnie</Winnie-Verloc> and brought in the breakfast tray. He used a tired, joking politeness and a hoarse, weak voice, like a man who had been talking loudly for many hours.",
+    "gpt-oss-20b": "He left it late and came back early, possibly as early as three or four in the morning. When he woke at ten, he told <Winnie-Verloc>Winnie</Winnie-Verloc> about breakfast, speaking in a weary but polite way, sounding like a man who had been talking hard for many hours.",
+    "grok-4-fast": "He left it late. He returned early, as early as three or four in the morning. He woke up at ten. He spoke to <Winnie-Verloc>Winnie</Winnie-Verloc>, who brought in the breakfast tray. His words were joking and polite but tired. His voice was hoarse and weak, like a man who had talked loudly for many hours.",
+    "kimi-k2-0905-exacto": "He stayed out until three or four in the morning. When he woke at ten, he spoke hoarsely and tiredly to <Winnie-Verloc>Winnie</Winnie-Verloc> as she brought breakfast. His voice was rough from hours of loud talk.",
+    "llama-4-maverick": "<Mr-Verloc>He</Mr-Verloc> went out late and came back early, sometimes as early as three or four in the morning. When <Winnie-Verloc>Winnie</Winnie-Verloc> brought in breakfast at ten, he spoke to her in a tired but friendly way, his voice sounding hoarse from talking a lot.",
+    "minimax-m2": "He left late and came back very early, around 3 or 4 in the morning. When he woke up at ten, he spoke to Winnie as she brought in his breakfast. He was joking but exhausted, and his voice was rough and hoarse from talking all night."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

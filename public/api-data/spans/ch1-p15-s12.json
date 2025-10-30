@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s12",
+    "originalHtml": "He touched off in quick succession a set of fierce rockets, angry catherine wheels, loudly exploding squibs&#x2014;and the matter might have turned out very serious.",
+    "originalText": "He touched off in quick succession a set of fierce rockets, angry catherine wheels, loudly exploding squibs—and the matter might have turned out very serious.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "12"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He quickly set off fireworks: rockets, catherine wheels, and exploding squibs. This could have been very dangerous.",
+    "claude-sonnet-4.5": "He lit a bunch of powerful fireworks one after another—rockets, spinning wheels, and loud firecrackers. This could have been very dangerous.",
+    "deepseek-r1t2-chimera": "He quickly set off bright rockets, spinning catherine wheels, and loud firecrackers. This could have been very dangerous.",
+    "gemini-2.5-flash": "He quickly lit several fierce rockets, spinning catherine wheels, and loud squibs. This could have become very serious.",
+    "gemini-2.5-flash-preview-09-2025": "He quickly set off rockets, spinning catherine wheels, and loud squibs. The situation could have turned out very serious.",
+    "gemini-2.5-pro": "He quickly set off several fireworks one after another, including rockets, catherine wheels, and loud squibs. The situation could have become very serious.",
+    "gemma-3-27b-it": "He quickly lit several loud fireworks, like rockets and spinning wheels. This could have caused a big problem.",
+    "glm-4.5-air": "He quickly set off a set of fierce rockets, angry catherine wheels, and loud firecrackers. This could have turned out very serious.",
+    "glm-4.6-exacto": "He quickly lit a series of fierce rockets, angry catherine wheels, and loudly exploding squibs. This could have turned out very serious.",
+    "gpt-5": "He set off fireworks one after another: rockets, catherine wheels, and loud squibs. It could have been very serious.",
+    "gpt-5-mini": "He quickly set off a series of big rockets, spinning firework wheels, and loud firecrackers. It could have become very dangerous.",
+    "gpt-oss-20b": "He lit a series of dangerous rockets, spinning fireworks, and loud little bombs one after another, and it could have turned out very serious.",
+    "grok-4-fast": "He quickly lit several fireworks one after another. These included fierce rockets, angry catherine wheels, and squibs that exploded loudly. This could have become very serious.",
+    "kimi-k2-0905-exacto": "He quickly lit a string of loud fireworks: sharp rockets, spinning wheels, and loud crackers. The situation could have become dangerous.",
+    "llama-4-maverick": "He lit a set of fireworks, including rockets and exploding squibs, one after another.",
+    "minimax-m2": "He lit many different fireworks one after another. This could have been very dangerous."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

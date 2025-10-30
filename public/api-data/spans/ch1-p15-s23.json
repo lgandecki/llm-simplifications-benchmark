@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s23",
+    "originalHtml": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> showed himself the most generous of lodgers.",
+    "originalText": "Mr. Verloc showed himself the most generous of lodgers.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "23"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous person who rented a room.",
+    "claude-sonnet-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous lodger.",
+    "deepseek-r1t2-chimera": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gemini-2.5-flash": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gemini-2.5-flash-preview-09-2025": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gemini-2.5-pro": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gemma-3-27b-it": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous tenant.",
+    "glm-4.5-air": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "glm-4.6-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous tenant.",
+    "gpt-5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gpt-5-mini": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "gpt-oss-20b": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the kindest of the tenants.",
+    "grok-4-fast": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous lodger.",
+    "kimi-k2-0905-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was the most generous renter.",
+    "llama-4-maverick": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous lodger.",
+    "minimax-m2": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was a very generous tenant."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

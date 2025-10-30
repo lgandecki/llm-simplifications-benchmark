@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p16-s5",
+    "originalHtml": "By this time a growth of thin fluffy hair had come to blur, like a golden mist, the sharp line of his small lower jaw.",
+    "originalText": "By this time a growth of thin fluffy hair had come to blur, like a golden mist, the sharp line of his small lower jaw.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "5"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "By now, thin fluffy hair had grown on his small lower jaw. It looked like a golden mist and softened the sharp line of his chin.",
+    "claude-sonnet-4.5": "By now, thin fluffy hair had grown on his lower jaw. It blurred the sharp edge.",
+    "deepseek-r1t2-chimera": "By now, thin, fluffy hair had grown like a golden mist, blurring his small jawline.",
+    "gemini-2.5-flash": "By then, thin, fluffy hair had grown, blurring the sharp line of his small lower jaw like a golden mist.",
+    "gemini-2.5-flash-preview-09-2025": "By this time, thin, fluffy hair had grown, blurring the sharp line of his small lower jaw like a golden mist.",
+    "gemini-2.5-pro": "Thin, fluffy golden hair had grown on his small jaw, softening its sharp line.",
+    "gemma-3-27b-it": "He now had a little fluffy hair on his chin. It made his jawline look softer, like a golden mist.",
+    "glm-4.5-air": "By now, thin, fluffy hair had grown and blurred the sharp line of his small jaw, like a golden mist.",
+    "glm-4.6-exacto": "By then, thin fluffy hair had grown on his small lower jaw. It made the sharp line of his jaw look blurry, like a golden mist.",
+    "gpt-5": "By now, fine, soft hair blurred the sharp outline of his small lower jaw. It looked like a golden mist.",
+    "gpt-5-mini": "By this time, thin, fluffy hair had started to grow. It blurred the sharp line of his small lower jaw like a golden mist.",
+    "gpt-oss-20b": "By then, a thin, fluffy hair growth had blurred the sharp edge of his small lower jaw, looking like a golden haze.",
+    "grok-4-fast": "By this time, thin fluffy hair had grown. It blurred the sharp line of his small lower jaw like a golden mist.",
+    "kimi-k2-0905-exacto": "By now, a soft layer of fine hair softened the edge of his small chin.",
+    "llama-4-maverick": "His small lower jaw was now softer because of his thin, fluffy hair.",
+    "minimax-m2": "By then, soft golden hair now covered his small jaw line."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

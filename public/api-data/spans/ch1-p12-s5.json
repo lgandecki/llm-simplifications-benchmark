@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p12-s5",
+    "originalHtml": "What his business was he did not say; but after his engagement to <Winnie-Verloc>Winnie</Winnie-Verloc> he took the trouble to get up before noon, and descending the basement stairs, make himself pleasant to <Winnies-mother>Winnie&apos;s mother</Winnies-mother> in the breakfast-room downstairs where she had her motionless being.",
+    "originalText": "What his business was he did not say; but after his engagement to Winnie he took the trouble to get up before noon, and descending the basement stairs, make himself pleasant to Winnie's mother in the breakfast-room downstairs where she had her motionless being.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "5"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He never said what his business was. But after getting engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he started waking up before noon. He would go down to the basement breakfast-room and try to be nice to <Winnies-mother>Winnie's mother</Winnies-mother>, who spent her time sitting there without moving.",
+    "claude-sonnet-4.5": "He didn't say what his business was. After getting engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made an effort to wake up before noon. He would go downstairs to be nice to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room.",
+    "deepseek-r1t2-chimera": "He did not say what his business was. After becoming engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he began getting up before noon. He would go down to the basement breakfast-room to be friendly with <Winnies-mother>Winnie's mother</Winnies-mother> there, where she stayed without moving.",
+    "gemini-2.5-flash": "He never said what his business was. However, after he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made an effort. He would get up before noon and go down the basement stairs. In the breakfast-room, he would be pleasant to <Winnies-mother>Winnie's mother</Winnies-mother>, who usually stayed there quietly.",
+    "gemini-2.5-flash-preview-09-2025": "He never revealed what his business was. After his engagement to <Winnie-Verloc>Winnie</Winnie-Verloc>, however, he made the effort to wake up before noon, go downstairs to the breakfast room, and be nice to <Winnies-mother>Winnie's mother</Winnies-mother>, who always sat motionless there.",
+    "gemini-2.5-pro": "He never said what his business was. But after he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he started getting up before noon. He would go down to the basement breakfast-room to be nice to <Winnies-mother>Winnie's mother</Winnies-mother>, who was always sitting there motionlessly.",
+    "gemma-3-27b-it": "He didn't say what his work was. But after he became engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he started getting up before noon. He would go down to the basement and try to be nice to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room, where she usually sat still.",
+    "glm-4.5-air": "He didn't say what his business was. After he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he started getting up before noon. He would then go down the stairs to the breakfast-room and try to be friendly with <Winnies-mother>Winnie's mother</Winnies-mother>, who was always there, not moving.",
+    "glm-4.6-exacto": "He did not say what his business was. But after he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made an effort. He woke up before noon. He went down to the basement. He was nice to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast-room. She was usually still there.",
+    "gpt-5": "He did not say what his business was. After he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made an effort to get up before noon. He went down the basement stairs and tried to be pleasant to <Winnies-mother>Winnie's mother</Winnies-mother> in the downstairs breakfast room, where she sat still.",
+    "gpt-5-mini": "He did not say what his business was. After he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he began getting up before noon. He went down the basement stairs to the breakfast room and tried to be pleasant to <Winnies-mother>Winnie's mother</Winnies-mother>, who sat very still.",
+    "gpt-oss-20b": "He didn’t say what he did. After he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he woke up before noon. He went down the basement stairs and tried to be nice to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room downstairs, where she was still.",
+    "grok-4-fast": "He did not say what his business was. But after his engagement to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made the effort to get up before noon. He went down the basement stairs. He tried to be pleasant to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room downstairs. That was where she spent her time without moving.",
+    "kimi-k2-0905-exacto": "He never said what his job was. After he promised to marry Winnie, he started waking up before noon. He walked down to the basement and tried to be nice to Winnie’s mother in the breakfast room.",
+    "llama-4-maverick": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> didn't say what his business was. However, after he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made an effort to get up early and be friendly to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room downstairs.",
+    "minimax-m2": "He didn't say what his job was. After he got engaged to <Winnie-Verloc>Winnie</Winnie-Verloc>, he made the effort to wake up before noon. He went down the basement stairs and was nice to <Winnies-mother>Winnie's mother</Winnies-mother> in the breakfast room downstairs where she sat very still."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

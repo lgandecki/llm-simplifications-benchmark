@@ -1,0 +1,136 @@
+{
+  "span": {
+    "id": "ch1-p14-s10",
+    "originalHtml": "But in view of <Winnie-Verloc>Winnie&apos;s</Winnie-Verloc> fondness for <Stevie>her delicate brother</Stevie>, and of <Mr-Verloc>Mr. Verloc&apos;s</Mr-Verloc> kind and generous disposition, she felt that the poor boy was pretty safe in this rough world.",
+    "originalText": "But in view of Winnie's fondness for her delicate brother, and of Mr. Verloc's kind and generous disposition, she felt that the poor boy was pretty safe in this rough world.",
+    "chapterId": "1",
+    "paragraphId": "14",
+    "sentenceId": "10"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her delicate brother</Stevie> very much. <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind and generous. Because of this, she believed the poor boy would be safe in the world.",
+    "claude-sonnet-4.5": "But <Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her delicate brother</Stevie>. <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind and generous. Because of this, she felt the poor boy would be safe in this rough world.",
+    "deepseek-r1t2-chimera": "<Winnie-Verloc>Winnie</Winnie-Verloc> loved her <Stevie>delicate brother</Stevie>. Because of this and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> kind and generous nature, she felt the poor boy was safe in this tough world.",
+    "gemini-2.5-flash": "But because of <Winnie-Verloc>Winnie's</Winnie-Verloc> fondness for <Stevie>her delicate brother</Stevie>, and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> kind and generous nature, she felt the poor boy was quite safe in this hard world.",
+    "gemini-2.5-flash-preview-09-2025": "However, <Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her frail brother</Stevie>. Also, <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind and generous. Because of this, she felt the poor boy was secure enough in this difficult world.",
+    "gemini-2.5-pro": "Because <Winnie-Verloc>Winnie's</Winnie-Verloc> was fond of <Stevie>her delicate brother</Stevie> and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> was kind and generous, she felt the boy was safe in this rough world.",
+    "gemma-3-27b-it": "<Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her brother</Stevie> very much. <Mr-Verloc>Mr. Verloc</Mr-Verloc> was also a kind and generous man. Because of this, she believed her brother would be okay, even though the world could be harsh.",
+    "glm-4.5-air": "Because <Winnie-Verloc>Winnie</Winnie-Verloc> cared about <Stevie>her delicate brother</Stevie> and <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind, she thought the poor boy would be okay in this difficult world.",
+    "glm-4.6-exacto": null,
+    "gpt-5": "<Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her delicate brother</Stevie>. <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind and generous. So she thought the poor boy was safe in this hard world.",
+    "gpt-5-mini": "She thought the poor boy would be safe in this rough world. She felt this because <Winnie-Verloc>Winnie's</Winnie-Verloc> love for <Stevie>her delicate brother</Stevie> and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> kind, generous nature.",
+    "gpt-oss-20b": "Because <Winnie-Verloc>Winnie's</Winnie-Verloc> liking of <Stevie>her delicate brother</Stevie> and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> kind nature, she felt the boy was safe in this rough world.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "<Winnie-Verloc>Winnie</Winnie-Verloc> loved <Stevie>her delicate brother</Stevie>, and <Mr-Verloc>Mr. Verloc</Mr-Verloc> was kind and generous. Their care made her feel the boy would be safe.",
+    "llama-4-maverick": "She felt that <Stevie>her delicate brother</Stevie> was pretty safe with <Mr-Verloc>Mr. Verloc</Mr-Verloc> because of <Winnie-Verloc>Winnie's</Winnie-Verloc> love for him and <Mr-Verloc>his</Mr-Verloc> kind nature.",
+    "minimax-m2": "Given <Winnie-Verloc>Winnie's</Winnie-Verloc> love for <Stevie>her delicate brother</Stevie> and <Mr-Verloc>Mr. Verloc's</Mr-Verloc> kind nature, she felt that Stevie was safe enough in this difficult world."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

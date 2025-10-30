@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s17",
+    "originalHtml": "His prominent, heavy-lidded eyes rolled sideways amorously and languidly, the bedclothes were pulled up to his chin, and his dark smooth moustache covered his thick lips capable of much honeyed banter.",
+    "originalText": "His prominent, heavy-lidded eyes rolled sideways amorously and languidly, the bedclothes were pulled up to his chin, and his dark smooth moustache covered his thick lips capable of much honeyed banter.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "17"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "His large, heavy eyes looked to the side slowly and romantically. The blankets were pulled up to his chin. He had a dark, smooth mustache that covered his thick lips, which were good at charming talk.",
+    "claude-sonnet-4.5": "His large, sleepy eyes looked sideways in a loving and lazy way. The bedcovers were pulled up to his chin. His dark, smooth mustache hid his thick lips, which could say many sweet and flattering things.",
+    "deepseek-r1t2-chimera": "His big, sleepy eyes rolled sideways in a slow, loving way. He had pulled the sheets up to his chin. His dark, neat mustache covered his thick lips, which often spoke sweet, playful words.",
+    "gemini-2.5-flash": "His large, sleepy eyes slowly rolled sideways with desire and laziness. The bedclothes were pulled up to his chin. A dark, smooth moustache covered his thick lips, which were skilled at sweet, playful talk.",
+    "gemini-2.5-flash-preview-09-2025": "His big, heavy eyes looked lazily and lovingly sideways. The covers were pulled up to his chin. A dark, smooth moustache covered his thick lips, which could deliver much sweet talk.",
+    "gemini-2.5-pro": "He slowly and lovingly rolled his large, heavy-lidded eyes to the side. The blankets were pulled up to his chin. His dark, smooth mustache covered his thick lips, which were good for sweet and playful talk.",
+    "gemma-3-27b-it": "His eyes moved slowly and lovingly to the side. He pulled the covers up to his chin. A dark moustache hid his full lips, which could easily speak sweet words.",
+    "glm-4.5-air": "His heavy-lidded eyes rolled sideways lovingly and slowly. The blankets were pulled up to his chin. His dark, smooth moustache covered his thick lips, which were good at sweet talk.",
+    "glm-4.6-exacto": "His big, heavy-lidded eyes moved slowly to the side with a loving look. The bed covers were pulled up to his chin. His dark, smooth moustache hid his thick lips, which could say sweet and playful things.",
+    "gpt-5": "His big, droopy eyes moved sideways, slow and flirtatious. He had the blankets up to his chin. His dark, smooth mustache hid his thick lips, good at sweet talk.",
+    "gpt-5-mini": "His large, heavy-lidded eyes rolled sideways in a lazy, loving way. He kept the bedclothes pulled up to his chin. His dark, smooth moustache hid thick lips that could produce a lot of sweet talk.",
+    "gpt-oss-20b": "His eyes were large and heavy. They rolled sideways in a relaxed, affectionate way. The sheet was pulled up to his chin. His dark moustache covered his thick lips, and he could speak sweetly.",
+    "grok-4-fast": "His big eyes with heavy lids looked sideways in a loving and lazy way. He had pulled the bedcovers up to his chin. His dark, smooth mustache hid his thick lips. Those lips could speak many sweet words.",
+    "kimi-k2-0905-exacto": "His half-closed eyes slid to the side in a slow, admiring look. He pulled the blankets up under his chin. His dark, smooth moustache hid his thick lips, which could speak sweet and amusing words.",
+    "llama-4-maverick": "He lay in bed with his eyes rolling sideways in a loving and lazy way. The blankets were pulled up to his chin. His dark, smooth moustache hid his thick lips, which were good at speaking sweetly.",
+    "minimax-m2": "His bulging, droopy eyes looked to the side lovingly and slowly. He pulled the blanket up to his chin. His dark moustache covered his thick lips that could give sweet talk."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

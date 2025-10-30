@@ -1,0 +1,491 @@
+{
+  "span": {
+    "id": "ch1-p6-s4",
+    "originalHtml": "In a commercial transaction of the retail order much depends on the seller&apos;s engaging and amiable aspect.",
+    "originalText": "In a commercial transaction of the retail order much depends on the seller's engaging and amiable aspect.",
+    "chapterId": "1",
+    "paragraphId": "6",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "In retail sales, how friendly and pleasant the seller looks matters a lot.",
+    "claude-sonnet-4.5": "In retail, a friendly and pleasant seller matters a lot.",
+    "deepseek-r1t2-chimera": "In retail sales, a lot depends on the seller having a friendly and approachable attitude.",
+    "gemini-2.5-flash": "When buying things in a store, the seller's friendly and pleasant manner is very important.",
+    "gemini-2.5-flash-preview-09-2025": "In retail sales, success greatly relies on the seller having a pleasant and friendly look.",
+    "gemini-2.5-pro": "In retail sales, a seller's friendly and welcoming appearance is very important.",
+    "gemma-3-27b-it": "When a store sells something, how friendly and pleasant the seller seems is very important.",
+    "glm-4.5-air": "In retail sales, the seller's friendliness is very important.",
+    "glm-4.6-exacto": "In retail sales, the seller's friendly and pleasant appearance is very important.",
+    "gpt-5": "In retail sales, a lot depends on the seller looking friendly and likable.",
+    "gpt-5-mini": "In retail sales, a lot depends on the seller. Their friendly, pleasant manner matters.",
+    "gpt-oss-20b": "The success of a retail sale depends a lot on how friendly and engaging the seller looks.",
+    "grok-4-fast": "In retail sales, success often depends on the seller's friendly and appealing appearance.",
+    "kimi-k2-0905-exacto": "A friendly seller helps a sale.",
+    "llama-4-maverick": "When buying something, the seller's friendly appearance is very important.",
+    "minimax-m2": "In a regular business deal, a lot depends on how friendly and pleasant the seller is."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    },
+    {
+      "spanId": "ch1-p6-s4",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:21:15"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 5492,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5493,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-pro",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5494,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5495,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5496,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5497,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "grok-4-fast",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5498,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5499,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5500,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5501,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5502,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5503,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5504,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5505,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "minimax-m2",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:21:15"
+    },
+    {
+      "id": 5506,
+      "spanId": "ch1-p6-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 11:21:15"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "wins": 8,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 0,
+      "losses": 8,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "gemini-2.5-flash-preview-09-2025",
+        "gemini-2.5-pro",
+        "glm-4.6-exacto",
+        "gpt-5",
+        "gpt-oss-20b",
+        "grok-4-fast",
+        "llama-4-maverick"
+      ]
+    },
+    {
+      "groupId": "claude-sonnet-4.5",
+      "representative": "claude-sonnet-4.5",
+      "models": [
+        "claude-sonnet-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash",
+        "gemma-3-27b-it",
+        "glm-4.5-air",
+        "gpt-5-mini",
+        "kimi-k2-0905-exacto",
+        "minimax-m2"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "note": null
+}

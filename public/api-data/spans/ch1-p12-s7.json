@@ -1,0 +1,136 @@
+{
+  "span": {
+    "id": "ch1-p12-s7",
+    "originalHtml": "He left its slightly stuffy cosiness with evident reluctance, but, all the same, remained out till the night was far advanced.",
+    "originalText": "He left its slightly stuffy cosiness with evident reluctance, but, all the same, remained out till the night was far advanced.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "7"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He didn't want to leave the warm, stuffy place. But he stayed out late anyway.",
+    "claude-sonnet-4.5": "He didn't want to leave the cozy place, but he did. He stayed out until very late at night.",
+    "deepseek-r1t2-chimera": "He clearly didn't want to leave the comfortable but a bit stuffy room, but he stayed out until very late at night.",
+    "gemini-2.5-flash": "He clearly didn't want to leave the cozy but slightly stuffy place, yet he stayed out until very late at night.",
+    "gemini-2.5-flash-preview-09-2025": "He clearly did not want to leave the slightly stuffy, comfortable room, but he remained outside until very late.",
+    "gemini-2.5-pro": "He was reluctant to leave the cozy, stuffy place, but he stayed out until very late at night anyway.",
+    "gemma-3-27b-it": "He didn't want to leave the comfortable room, but he stayed out late anyway.",
+    "glm-4.5-air": null,
+    "glm-4.6-exacto": null,
+    "gpt-5": "He left its slightly stuffy comfort reluctantly. Still, he stayed out late into the night.",
+    "gpt-5-mini": "He left the slightly stuffy coziness with obvious reluctance. Still, he stayed out late into the night.",
+    "gpt-oss-20b": "He left the somewhat cramped comfort reluctantly but stayed outside until later in the evening.",
+    "grok-4-fast": "He left its slightly stuffy coziness with clear reluctance. But he still stayed out until late at night.",
+    "kimi-k2-0905-exacto": "He left the cozy but stuffy room clearly reluctant. Still, he stayed out very late into the night.",
+    "llama-4-maverick": "He left the warm and slightly stuffy place clearly not wanting to, but he stayed out late into the night.",
+    "minimax-m2": "He left the hot, cozy room reluctantly. However, he still stayed out until very late at night."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

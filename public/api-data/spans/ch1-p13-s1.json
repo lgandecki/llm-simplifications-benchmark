@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p13-s1",
+    "originalHtml": "And with her straight, unfathomable glance she answered that she would be so, of course.",
+    "originalText": "And with her straight, unfathomable glance she answered that she would be so, of course.",
+    "chapterId": "1",
+    "paragraphId": "13",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "She looked straight at him with a calm, steady gaze and said yes, of course she would be nice to them.",
+    "claude-sonnet-4.5": "She looked straight at him and said she would, of course.",
+    "deepseek-r1t2-chimera": "With her direct, mysterious look, she said she would do that, of course.",
+    "gemini-2.5-flash": "With a direct, unreadable look, she agreed, of course.",
+    "gemini-2.5-flash-preview-09-2025": "She gave him a straight, mysterious look and answered that she would certainly do it.",
+    "gemini-2.5-pro": "She gave him a direct, unreadable look and said that, of course, she would.",
+    "gemma-3-27b-it": "<Alice>She looked at him directly and said she would be nice, as expected.</Alice>",
+    "glm-4.5-air": null,
+    "glm-4.6-exacto": "She looked at him with a straight, unreadable gaze. She said she would do it, of course.",
+    "gpt-5": "She gave a steady, unreadable look and said she would, of course.",
+    "gpt-5-mini": "She gave a direct, unreadable look. She said she would, of course.",
+    "gpt-oss-20b": "With her direct, deep look, she said she would, of course.",
+    "grok-4-fast": "She looked at him with a direct and mysterious gaze. She said she would, of course.",
+    "kimi-k2-0905-exacto": "She looked at him steadily and said she would.",
+    "llama-4-maverick": "She said she would, of course, looking straight at him.",
+    "minimax-m2": "And with her direct, serious look she said yes, she would be nice to them, of course."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

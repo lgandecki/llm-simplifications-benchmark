@@ -1,0 +1,536 @@
+{
+  "span": {
+    "id": "ch1-p2-s4",
+    "originalHtml": "In the daytime the door remained closed; in the evening it stood discreetly but suspiciously ajar.",
+    "originalText": "In the daytime the door remained closed; in the evening it stood discreetly but suspiciously ajar.",
+    "chapterId": "1",
+    "paragraphId": "2",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "During the day, the door was closed. At night, it was left slightly open, but in a way that seemed strange and secretive.",
+    "claude-sonnet-4.5": "During the day, the door stayed closed. In the evening, it was slightly open in a way that seemed suspicious.",
+    "deepseek-r1t2-chimera": "During the day, the door stayed closed. At night, it was slightly open, but in a way that seemed secret and suspicious.",
+    "gemini-2.5-flash": "During the day, the door stayed closed. But in the evening, it was open just a little, looking secretive and suspicious.",
+    "gemini-2.5-flash-preview-09-2025": "During the day, the door stayed closed. In the evening, it was slightly open, looking careful but suspicious.",
+    "gemini-2.5-pro": "The door was closed during the day. At night, it was suspiciously left a little open.",
+    "gemma-3-27b-it": "The door was closed during the day. At night, it was left slightly open, almost secretly.",
+    "glm-4.5-air": "During the day, the door was closed. In the evening, it was only slightly open, both quietly and carefully.",
+    "glm-4.6-exacto": "The door stayed closed during the day. In the evening, it was slightly open, which seemed both careful and suspicious.",
+    "gpt-5": "During the day, the door stayed closed. In the evening, it was slightly open and seemed suspicious.",
+    "gpt-5-mini": "During the day the door stayed closed. In the evening it was slightly open and looked suspicious.",
+    "gpt-oss-20b": "During the day the door was shut. At night it was a little open.",
+    "grok-4-fast": "During the day, the door stayed closed. In the evening, it was slightly open in a quiet but suspicious way.",
+    "kimi-k2-0905-exacto": "The door stayed shut during the day. At night it was slightly open, quiet but unsettling.",
+    "llama-4-maverick": "The door was closed during the day. At night, it was slightly open, which looked suspicious.",
+    "minimax-m2": "During the day, the door stayed closed. In the evening, it was partly open in a way that seemed both careful and strange."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    },
+    {
+      "spanId": "ch1-p2-s4",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:54"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 4061,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4062,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4063,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-pro",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4064,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4065,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4066,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4067,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4068,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "minimax-m2",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4069,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4070,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "grok-4-fast",
+      "result": "draw",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4071,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4072,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemma-3-27b-it",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "gemma-3-27b-it",
+      "canonicalA": "gemma-3-27b-it",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4073,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4074,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4075,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4076,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4077,
+      "spanId": "ch1-p2-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:13:54"
+    },
+    {
+      "id": 4078,
+      "spanId": "ch1-p2-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gemma-3-27b-it",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:13:54"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 8,
+      "losses": 3,
+      "draws": 4,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 8,
+      "losses": 3,
+      "draws": 4,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 8,
+      "losses": 3,
+      "draws": 4,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 8,
+      "losses": 3,
+      "draws": 4,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "wins": 8,
+      "losses": 3,
+      "draws": 4,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 5,
+      "losses": 8,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 5,
+      "losses": 8,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 5,
+      "losses": 8,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 0,
+      "losses": 11,
+      "draws": 4,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 0,
+      "losses": 11,
+      "draws": 4,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 0,
+      "losses": 11,
+      "draws": 4,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "wins": 0,
+      "losses": 11,
+      "draws": 4,
+      "tieGroupId": "gemma-3-27b-it"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 0,
+      "losses": 11,
+      "draws": 4,
+      "tieGroupId": "gemma-3-27b-it"
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash"
+      ]
+    },
+    {
+      "groupId": "claude-sonnet-4.5",
+      "representative": "claude-sonnet-4.5",
+      "models": [
+        "claude-sonnet-4.5",
+        "gemini-2.5-pro",
+        "gpt-5",
+        "gpt-5-mini",
+        "llama-4-maverick"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash-preview-09-2025",
+      "representative": "gemini-2.5-flash-preview-09-2025",
+      "models": [
+        "gemini-2.5-flash-preview-09-2025",
+        "glm-4.6-exacto",
+        "minimax-m2"
+      ]
+    },
+    {
+      "groupId": "gemma-3-27b-it",
+      "representative": "gemma-3-27b-it",
+      "models": [
+        "gemma-3-27b-it",
+        "glm-4.5-air",
+        "gpt-oss-20b",
+        "grok-4-fast",
+        "kimi-k2-0905-exacto"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "note": null
+}

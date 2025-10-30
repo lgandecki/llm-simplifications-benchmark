@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p14-s1",
+    "originalHtml": "How much more he told her as to his occupation it was impossible for <Winnies-mother>Winnie&apos;s mother</Winnies-mother> to discover.",
+    "originalText": "How much more he told her as to his occupation it was impossible for Winnie's mother to discover.",
+    "chapterId": "1",
+    "paragraphId": "14",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Winnies-mother>Winnie's mother</Winnies-mother> could not find out what else he told her about his work.",
+    "claude-sonnet-4.5": "<Winnies-mother>Winnie's mother</Winnies-mother> couldn't find out what else he told her about his job.",
+    "deepseek-r1t2-chimera": "<Winnies-mother>Winnie's mother</Winnies-mother> could not find out how much more he told her about his job.",
+    "gemini-2.5-flash": "<Winnies-mother>Winnie's mother</Winnies-mother> couldn't find out how much more he told her about his job.",
+    "gemini-2.5-flash-preview-09-2025": "<Winnies-mother>Winnie's mother</Winnies-mother> could not find out how much more he told her about his job.",
+    "gemini-2.5-pro": "<Winnies-mother>Winnie's mother</Winnies-mother> could not find out anything more he told her about his job.",
+    "gemma-3-27b-it": "It was impossible for <Winnies-mother>Winnie's mother</Winnies-mother> to find out any more about what he did for work.",
+    "glm-4.5-air": "He told her more about his job, but <Winnies-mother>Winnie's mother</Winnies-mother> couldn't find out what he said.",
+    "glm-4.6-exacto": "It was impossible for <Winnies-mother>Winnie's mother</Winnies-mother> to find out more about his job.",
+    "gpt-5": "<Winnies-mother>Winnie's mother</Winnies-mother> couldn't find out how much more he told her about his job.",
+    "gpt-5-mini": "It was impossible for <Winnies-mother>Winnie's mother</Winnies-mother> to find out how much more he had told her about his job.",
+    "gpt-oss-20b": "He told her more about his job, but <Winnies-mother>Winnie's mother</Winnies-mother> could not learn about it.",
+    "grok-4-fast": "Winnie's mother could not find out how much more he told her about his job.",
+    "kimi-k2-0905-exacto": "<Winnies-mother>Winnie's mother</Winnies-mother> could not find out how much more he told her about his job.",
+    "llama-4-maverick": "<Winnies-mother>Winnie's mother</Winnies-mother> couldn't figure out much more about his job.",
+    "minimax-m2": "<Winnies-mother>Winnie's mother</Winnies-mother> couldn't find out what else he told her about his work."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

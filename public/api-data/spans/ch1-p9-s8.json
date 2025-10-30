@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p9-s8",
+    "originalHtml": "They were apparent in the extremely neat and artistic arrangement of her glossy dark hair.",
+    "originalText": "They were apparent in the extremely neat and artistic arrangement of her glossy dark hair.",
+    "chapterId": "1",
+    "paragraphId": "9",
+    "sentenceId": "8"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "They were visible in how neatly and artfully she arranged her shiny dark hair.",
+    "claude-sonnet-4.5": "They were apparent in how neatly and beautifully her shiny dark hair was arranged.",
+    "deepseek-r1t2-chimera": "They showed in how neatly and stylishly she arranged her shiny dark hair.",
+    "gemini-2.5-flash": "They were apparent in the very neat and artistic styling of her glossy dark hair.",
+    "gemini-2.5-flash-preview-09-2025": "The traces were visible in her glossy dark hair, which was styled very neatly and artistically.",
+    "gemini-2.5-pro": "It was clear from the very neat and artistic way she styled her shiny, dark hair.",
+    "gemma-3-27b-it": "These features showed in how carefully and beautifully she styled her shiny dark hair.",
+    "glm-4.5-air": "Her glossy dark hair was arranged in a very neat and artistic way, showing they were there.",
+    "glm-4.6-exacto": "You could see it in how she arranged her shiny dark hair. It was very neat and artistic.",
+    "gpt-5": "They showed in how neatly and stylishly she wore her shiny dark hair.",
+    "gpt-5-mini": "Those traits showed in the very neat, stylish way she wore her shiny dark hair.",
+    "gpt-oss-20b": "They were clear in the neat, artistic way her dark glossy hair was styled.",
+    "grok-4-fast": "You could see these traces in the very neat and artistic way she arranged her shiny dark hair.",
+    "kimi-k2-0905-exacto": "Her shiny dark hair was neatly and nicely styled.",
+    "llama-4-maverick": "This was clear in how neatly and artistically she wore her shiny dark hair.",
+    "minimax-m2": "You could see them in her perfectly styled dark hair."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s16",
+    "originalHtml": "His motives for this stroke of originality were difficult to discover.",
+    "originalText": "His motives for this stroke of originality were difficult to discover.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "16"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "It was hard to understand why he did this unusual thing.",
+    "claude-sonnet-4.5": "It was hard to figure out why he did this unusual thing.",
+    "deepseek-r1t2-chimera": "It was hard to understand why he did something so unusual.",
+    "gemini-2.5-flash": "It was hard to find out why he did something so original.",
+    "gemini-2.5-flash-preview-09-2025": "It was hard to know his reasons for this strange action.",
+    "gemini-2.5-pro": "It was unclear why he did something so original.",
+    "gemma-3-27b-it": "It was hard to understand why he did this.",
+    "glm-4.5-air": "It was hard to understand why he did this original act.",
+    "glm-4.6-exacto": "It was hard to figure out why he did this unusual thing.",
+    "gpt-5": "It was hard to tell why he did it.",
+    "gpt-5-mini": "It was hard to tell why he did this unusual thing.",
+    "gpt-oss-20b": "It was hard to find out why he did this creative act.",
+    "grok-4-fast": "It was hard to figure out his reasons for this original act.",
+    "kimi-k2-0905-exacto": "It was hard to tell why he had done something so different.",
+    "llama-4-maverick": "It was hard to understand why he did this strange thing.",
+    "minimax-m2": "His reasons for this creative act were hard to figure out."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

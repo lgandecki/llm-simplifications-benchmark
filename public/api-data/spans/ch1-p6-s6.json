@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p6-s6",
+    "originalHtml": "With a firm, steady-eyed impudence, which seemed to hold back the threat of some abominable menace, he would proceed to sell over the counter some object looking obviously and scandalously not worth the money which passed in the transaction: a small cardboard box with apparently nothing inside, for instance, or one of those carefully closed yellow flimsy envelopes, or a soiled volume in paper covers with a promising title.",
+    "originalText": "With a firm, steady-eyed impudence, which seemed to hold back the threat of some abominable menace, he would proceed to sell over the counter some object looking obviously and scandalously not worth the money which passed in the transaction: a small cardboard box with apparently nothing inside, for instance, or one of those carefully closed yellow flimsy envelopes, or a soiled volume in paper covers with a promising title.",
+    "chapterId": "1",
+    "paragraphId": "6",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "With bold confidence that seemed almost threatening, he would sell customers items over the counter that were clearly worth much less than what they paid. He might sell an empty cardboard box, a sealed yellow envelope, or a worn paperback book with an attractive cover.",
+    "claude-sonnet-4.5": "He would sell items across the counter with a bold, unwavering stare that seemed to carry a hidden threat. The items he sold were clearly not worth the money. For example, he might sell a small cardboard box that appeared empty, a sealed yellow envelope, or a dirty paperback book with an interesting title.",
+    "deepseek-r1t2-chimera": "He sold items with a bold, steady stare that seemed to hold back a terrible threat. The things he sold were clearly not worth the money. For example, he might sell a small cardboard box that looked empty, or a thin yellow envelope that was tightly sealed, or a dirty paperback book with a tempting title.",
+    "gemini-2.5-flash": "He would sell objects with a bold, steady, rude stare that seemed to hide a terrible threat. These items were clearly not worth the price paid. For instance, he might sell a small cardboard box that looked empty. He might also sell a carefully sealed, thin yellow envelope. Or a dirty paperback book with an interesting title.",
+    "gemini-2.5-flash-preview-09-2025": "He would sell items at the counter with a bold, steady stare that suggested a terrible, hidden threat. The objects he sold were clearly not worth the high price paid. Examples included a small box that seemed empty, a sealed yellow envelope, or a dirty book with an interesting title.",
+    "gemini-2.5-pro": "He had a firm, rude gaze that seemed to hide a terrible threat. He would sell things that were obviously overpriced, like a small box that looked empty, a thin yellow envelope, or a dirty paperback book with a good title.",
+    "gemma-3-27b-it": "He would sell items over the counter with a bold and defiant look, hinting at hidden trouble. These items often looked cheap and were not worth the price. For example, he might sell an empty cardboard box, a sealed yellow envelope, or a dirty book with a hopeful title.",
+    "glm-4.5-air": "He had a bold confidence that hinted at danger. He sold overpriced items over the counter, such as small cardboard boxes that seemed empty, sealed yellow envelopes, or worn paper books with attractive titles.",
+    "glm-4.6-exacto": "He looked bold and steady, as if stopping a great danger. He would then sell something over the counter that was clearly not worth the money. For example, he might sell a small empty cardboard box, a tightly sealed yellow envelope, or a dirty paperback book with an exciting title.",
+    "gpt-5": "With calm, bold eyes, as if holding back some danger, he would sell at the counter something clearly not worth the price. For example, a small cardboard box that seemed empty, a sealed flimsy yellow envelope, or a dirty paperback with an enticing title.",
+    "gpt-5-mini": "He kept a steady, bold stare as if holding back some terrible threat. Then he would sell items over the counter that clearly weren't worth the money. They might be a small cardboard box that seemed empty, a carefully sealed thin yellow envelope, or a dirty paperback with a promising title.",
+    "gpt-oss-20b": "He looked confident and steady, as if keeping danger at bay. He sold items that looked obviously worthless. These included a small cardboard box with nothing inside, a yellow flimsy envelope, or a dirty book with an appealing title.",
+    "grok-4-fast": "He would sell items over the counter with bold, steady-eyed cheekiness. This cheekiness seemed to hide a horrible threat. The items clearly did not seem worth the money paid for them. For example, he might sell a small cardboard box that looked empty. Or he might sell a thin yellow envelope sealed shut. Or he might sell a dirty paperback book with an appealing title.",
+    "kimi-k2-0905-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> sold worthless things with a bold stare. He offered a tiny empty box, a thin yellow envelope, or a dirty booklet with a catchy title. Yet the price was high.",
+    "llama-4-maverick": "<Mr-Verloc>He</Mr-Verloc> would sell things that were clearly not worth the money, like an empty box, a sealed envelope, or a dirty book, with a confident and cheeky attitude that hinted at something bad.",
+    "minimax-m2": "He acted with bold confidence that seemed to push away any sense of terrible danger. Then he would sell items over the counter that were clearly not worth the money customers paid. For example, small empty cardboard boxes, sealed yellow envelopes, or dirty paperbacks with appealing titles."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

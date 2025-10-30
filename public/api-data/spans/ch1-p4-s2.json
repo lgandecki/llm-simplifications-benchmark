@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p4-s2",
+    "originalHtml": "Some of that last kind had the collars of their overcoats turned right up to their moustaches, and traces of mud on the bottom of their nether garments, which had the appearance of being much worn and not very valuable.",
+    "originalText": "Some of that last kind had the collars of their overcoats turned right up to their moustaches, and traces of mud on the bottom of their nether garments, which had the appearance of being much worn and not very valuable.",
+    "chapterId": "1",
+    "paragraphId": "4",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Some of these men had their overcoat collars turned up high, almost to their moustaches. Their pants had mud on the bottom and looked worn and cheap.",
+    "claude-sonnet-4.5": "Some of these men had their coat collars turned up to their mustaches. Mud covered the bottoms of their pants. Their clothes looked worn out and cheap.",
+    "deepseek-r1t2-chimera": "Some of them wore their coat collars turned up to their moustaches. Their trousers had mud stains at the bottom. These clothes looked old and not very valuable.",
+    "gemini-2.5-flash": "Some of them had their overcoat collars pulled high, up to their moustaches. Their trousers had mud on the bottom and looked very worn and cheap.",
+    "gemini-2.5-flash-preview-09-2025": "Some of them turned their overcoat collars up high, reaching their mustaches. Their pants had mud on the bottoms and looked very worn out and cheap.",
+    "gemini-2.5-pro": "Some of these men had their coat collars turned up to their mustaches and mud on the bottom of their pants. Their pants looked old and cheap.",
+    "gemma-3-27b-it": "Some of these men wore their coats pulled up high, almost to their mouths. They also had mud on their pants, which looked old and cheap.",
+    "glm-4.5-air": null,
+    "glm-4.6-exacto": "Some of the older men had their overcoat collars turned up to their moustaches. Their pants had mud on the bottom. The pants looked worn and not very valuable.",
+    "gpt-5": "Some men wore their overcoat collars turned up to their moustaches. They had mud at the bottom of their pants. Their pants looked very worn and cheap.",
+    "gpt-5-mini": "Some of those men had their overcoat collars turned up to their moustaches. They had mud on the bottoms of their trousers. Their clothes looked very worn and cheap.",
+    "gpt-oss-20b": "Some of them had their overcoat collars raised up to their mustaches. Mud was visible on the bottoms of their pants, making their clothes look old and cheap.",
+    "grok-4-fast": "Some of those men had turned up the collars of their overcoats to their mustaches. Mud stained the bottoms of their pants. The pants looked very worn and not valuable.",
+    "kimi-k2-0905-exacto": "Some of these older men had their coat collars pulled up to their moustaches. Their trousers were muddy at the bottom and looked old and cheap.",
+    "llama-4-maverick": "Some of the older men had their overcoat collars pulled up to their moustaches and had mud on the bottom of their worn, cheap-looking trousers.",
+    "minimax-m2": "Some of these older men had their coat collars pulled up high and mud on their pants. Their clothes looked old and cheap."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

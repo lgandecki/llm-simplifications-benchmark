@@ -1,0 +1,558 @@
+{
+  "span": {
+    "id": "ch1-p4-s3",
+    "originalHtml": "And the legs inside them did not, as a general rule, seem of much account either.",
+    "originalText": "And the legs inside them did not, as a general rule, seem of much account either.",
+    "chapterId": "1",
+    "paragraphId": "4",
+    "sentenceId": "3"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "And their legs didn't seem important either.",
+    "claude-sonnet-4.5": "The legs inside them usually didn't look very good either.",
+    "deepseek-r1t2-chimera": "The legs inside those garments usually didn't seem important either.",
+    "gemini-2.5-flash": "And generally, the legs inside them didn't seem very important either.",
+    "gemini-2.5-flash-preview-09-2025": "Usually, the legs inside them also did not seem very important.",
+    "gemini-2.5-pro": "Their legs didn't look like much either.",
+    "gemma-3-27b-it": "Their legs didn't usually seem important, either.",
+    "glm-4.5-air": "And the legs inside them usually weren't very impressive either.",
+    "glm-4.6-exacto": "The legs inside them usually did not seem important either.",
+    "gpt-5": "The legs inside them usually weren't impressive either.",
+    "gpt-5-mini": "Generally, the legs inside them didn't look worth much either.",
+    "gpt-oss-20b": "And the legs they had inside them did not seem important either.",
+    "grok-4-fast": "And the legs inside them did not seem very strong either, as a general rule.",
+    "kimi-k2-0905-exacto": "The legs inside them usually looked unimportant too.",
+    "llama-4-maverick": "Most of the time, the legs inside them didn't seem very impressive either.",
+    "minimax-m2": "And the legs inside them were usually not worth much either."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "grok-4-fast",
+      "rating": 1,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    },
+    {
+      "spanId": "ch1-p4-s3",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 09:53:40"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 2188,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "glm-4.5-air",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2189,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "glm-4.5-air",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2190,
+      "spanId": "ch1-p4-s3",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2191,
+      "spanId": "ch1-p4-s3",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "minimax-m2",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2192,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2193,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2194,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2195,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2196,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2197,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2198,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2199,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "gemini-2.5-pro",
+      "result": "a",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2200,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2201,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2202,
+      "spanId": "ch1-p4-s3",
+      "modelA": "glm-4.5-air",
+      "modelB": "grok-4-fast",
+      "result": "a",
+      "keptModel": "glm-4.5-air",
+      "canonicalA": "glm-4.5-air",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2203,
+      "spanId": "ch1-p4-s3",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "claude-sonnet-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2204,
+      "spanId": "ch1-p4-s3",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2205,
+      "spanId": "ch1-p4-s3",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "grok-4-fast",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2206,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2207,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "grok-4-fast",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 09:53:40"
+    },
+    {
+      "id": 2208,
+      "spanId": "ch1-p4-s3",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "grok-4-fast",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 09:53:40"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 1,
+      "losses": 7,
+      "draws": 7,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 9,
+      "losses": 6,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 10,
+      "losses": 3,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 10,
+      "losses": 3,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 10,
+      "losses": 3,
+      "draws": 2,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "glm-4.5-air"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "glm-4.5-air"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "wins": 13,
+      "losses": 0,
+      "draws": 2,
+      "tieGroupId": "glm-4.5-air"
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 1,
+      "wins": 0,
+      "losses": 15,
+      "draws": 0
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "glm-4.5-air",
+      "representative": "glm-4.5-air",
+      "models": [
+        "glm-4.5-air",
+        "gpt-5",
+        "llama-4-maverick"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-pro",
+      "representative": "gemini-2.5-pro",
+      "models": [
+        "gemini-2.5-pro",
+        "gpt-5-mini",
+        "minimax-m2"
+      ]
+    },
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-preview-09-2025",
+        "gemma-3-27b-it",
+        "glm-4.6-exacto",
+        "gpt-oss-20b",
+        "kimi-k2-0905-exacto"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "note": null
+}

@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s17",
+    "originalHtml": "It was only later on that <Winnie-Verloc>Winnie</Winnie-Verloc> obtained from him a misty and confused confession.",
+    "originalText": "It was only later on that Winnie obtained from him a misty and confused confession.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "17"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Only later did <Winnie-Verloc>Winnie</Winnie-Verloc> get him to confess, though what he said was unclear and hard to understand.",
+    "claude-sonnet-4.5": "It was only later that <Winnie-Verloc>Winnie</Winnie-Verloc> got him to confess. His confession was unclear and confusing.",
+    "deepseek-r1t2-chimera": "<Winnie-Verloc>Winnie</Winnie-Verloc> only got a vague and confused confession from him later.",
+    "gemini-2.5-flash": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> got an unclear and confused confession from him.",
+    "gemini-2.5-flash-preview-09-2025": "Later on, <Winnie-Verloc>Winnie</Winnie-Verloc> got only a vague and confused confession from him.",
+    "gemini-2.5-pro": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> got a confusing and unclear confession from him.",
+    "gemma-3-27b-it": "<Winnie-Verloc>Winnie</Winnie-Verloc> only got a vague and unclear explanation from him later.",
+    "glm-4.5-air": "<Winnie-Verloc>Winnie</Winnie-Verloc> only got a vague confession from him later.",
+    "glm-4.6-exacto": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> got a confused confession from him.",
+    "gpt-5": "Only later, <Winnie-Verloc>Winnie</Winnie-Verloc> got a vague, confused confession from him.",
+    "gpt-5-mini": "<Winnie-Verloc>Winnie</Winnie-Verloc> only got a vague, confused confession from him later.",
+    "gpt-oss-20b": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> received a confused confession from him.",
+    "grok-4-fast": "Only later did <Winnie-Verloc>Winnie</Winnie-Verloc> get a vague and unclear confession from him.",
+    "kimi-k2-0905-exacto": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> got a hazy and mixed-up confession from him.",
+    "llama-4-maverick": "<Winnie-Verloc>Winnie</Winnie-Verloc> got a unclear and mixed-up confession from him later.",
+    "minimax-m2": "Later, <Winnie-Verloc>Winnie</Winnie-Verloc> got a confusing confession from him."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

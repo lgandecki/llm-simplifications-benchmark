@@ -1,0 +1,530 @@
+{
+  "span": {
+    "id": "ch1-p3-s1",
+    "originalHtml": "The window contained photographs of more or less undressed dancing girls; nondescript packages in wrappers like patent medicines; closed yellow paper envelopes, very flimsy, and marked two-and-six in heavy black figures; a few numbers of ancient French comic publications hung across a string as if to dry; a dingy blue china bowl, a casket of black wood, bottles of marking ink, and rubber stamps; a few books, with titles hinting at impropriety; a few apparently old copies of obscure newspapers, badly printed, with titles like <em>The Torch</em> , <em>The Gong</em> &#x2014;rousing titles.",
+    "originalText": "The window contained photographs of more or less undressed dancing girls; nondescript packages in wrappers like patent medicines; closed yellow paper envelopes, very flimsy, and marked two-and-six in heavy black figures; a few numbers of ancient French comic publications hung across a string as if to dry; a dingy blue china bowl, a casket of black wood, bottles of marking ink, and rubber stamps; a few books, with titles hinting at impropriety; a few apparently old copies of obscure newspapers, badly printed, with titles like The Torch , The Gong —rousing titles.",
+    "chapterId": "1",
+    "paragraphId": "3",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The window display held photographs of partially clothed dancing girls. There were plain packages wrapped like medicine boxes. Yellow paper envelopes were stacked and marked with prices. Old French comic books hung on a string to dry. A blue china bowl, a black wooden box, bottles of ink, and rubber stamps sat on display. A few books had titles that suggested they contained improper content. Some old, poorly printed newspapers with titles like <em>The Torch</em> and <em>The Gong</em> were also shown.",
+    "claude-sonnet-4.5": "The window displayed many items. There were photos of dancing girls wearing little clothing. There were plain packages wrapped like medicine boxes. There were thin yellow envelopes marked with a price of two shillings and sixpence in bold black numbers. A few old French comic magazines hung on a string as if drying. There was a dirty blue china bowl and a black wooden box. There were bottles of ink and rubber stamps. There were some books with titles suggesting inappropriate content. There were old copies of unknown newspapers with poor printing. These papers had names like <em>The Torch</em> and <em>The Gong</em>, which were exciting titles.",
+    "deepseek-r1t2-chimera": "The window displayed pictures of dancing girls in revealing outfits. There were plain packages that looked like medicine. Thin yellow paper envelopes were marked with a price of two shillings and six pence in black numbers. Old French comic magazines hung on a string as if drying. A dirty blue china bowl, a black wood box, bottles of ink, and rubber stamps were there. Several books had titles suggesting bad behavior. There were also old copies of little-known newspapers, printed poorly, called <em>The Torch</em> and <em>The Gong</em> —names meant to grab attention.",
+    "gemini-2.5-flash": "The window displayed many different items. It had photographs of partially dressed dancing girls. There were also plain packages that looked like old medicines. Flimsy yellow envelopes, marked 'two-and-six' in bold black numbers, were visible. A few old French comic magazines hung on a string as if to dry. Other items included a dirty blue china bowl, a black wooden box, bottles of marking ink, and rubber stamps. There were also some books with suggestive titles. Finally, the window held old, poorly printed copies of unknown newspapers with exciting titles such as <em>The Torch</em> and <em>The Gong</em>.",
+    "gemini-2.5-flash-preview-09-2025": "The window displayed photos of lightly dressed dancing girls. It also contained plain packages wrapped like medicines, and thin yellow envelopes marked 'two-and-six' in bold letters. Old French comic magazines hung on a string as if to dry. There was also a dull blue china bowl, a black wooden box, marking ink, and rubber stamps. The display finished with a few books that suggested improper content. It also featured some old, poorly printed papers with exciting titles, such as <em>The Torch</em> and <em>The Gong</em>.",
+    "gemini-2.5-pro": "The window displayed many items. It had photos of partially dressed dancing girls, plain packages that looked like medicine, and thin yellow envelopes. Old French comic books were hung on a string. There was also a dirty blue bowl, a black wooden box, bottles of ink, and rubber stamps. Finally, it showed a few books with suggestive titles and some old, poorly printed newspapers with exciting titles like <em>The Torch</em> and <em>The Gong</em>.",
+    "gemma-3-27b-it": "The window displayed photos of nearly nude dancers. There were also wrapped packages that looked like medicine, and thin yellow envelopes marked with the price '2s 6d'. Old French comics were hung up to dry. A dirty blue bowl, a black box, ink, and stamps were visible. Some books had suggestive titles. There were also old, poorly printed newspapers with exciting names like <em>The Torch</em> and <em>The Gong</em>.",
+    "glm-4.5-air": "The window had many items. There were photos of dancing girls with little clothing. There were packages wrapped like medicine bottles. Yellow paper envelopes showed the price of two shillings and sixpence. Ancient French comics were hung on a string to dry. A blue china bowl, a black wooden box, ink bottles, and rubber stamps were also there. Some books had inappropriate titles. Old newspapers like <em>The Torch</em> and <em>The Gong</em> were shown, with exciting titles.",
+    "glm-4.6-exacto": "The window had photos of partially dressed dancers. It held plain packages wrapped like medicine. There were thin yellow paper envelopes marked with a price. Old French comics hung on a string to dry. A dirty blue bowl, a black wooden box, ink bottles, and rubber stamps were there. Some books had titles suggesting improper content. There were old, poorly printed newspapers with bold names like <em>The Torch</em> and <em>The Gong</em>.",
+    "gpt-5": "The window showed photos of scantily dressed dancing girls. There were plain packages wrapped like patent medicines. There were thin yellow envelopes, sealed and marked two-and-six in bold black numbers. A few old French comic magazines hung on a string as if to dry. There was a dingy blue china bowl, a black wooden box, bottles of marking ink, and rubber stamps. There were a few books with suggestive titles. There were some old, poorly printed copies of little-known newspapers with exciting titles like <em>The Torch</em> and <em>The Gong</em>.",
+    "gpt-5-mini": "The window showed photographs of partly undressed dancing girls. Plain packages were wrapped like patent medicines. Thin yellow paper envelopes, marked two-and-six in bold black figures, looked very flimsy. A few old French comic magazines hung on a string to dry. There was a dingy blue china bowl and a black wooden casket. There were bottles of marking ink and rubber stamps. A few books had suggestive titles. A few old, obscure newspapers were poorly printed. Their bold titles included <em>The Torch</em> and <em>The Gong</em>.",
+    "gpt-oss-20b": "The window held many different items. There were pictures of partly naked dancing girls and plain wrapped objects, like patent medicines. Thin yellow envelopes were marked with big black numbers 2‑6. Some old French comic books hung on a string to dry. Other things included a dirty blue porcelain bowl, a black wooden chest, bottles of ink, and rubber stamps. A few books had suggestive titles, and some old newspapers were badly printed and carried bold names like <em>The Torch</em> and <em>The Gong</em>.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "The window showed photos of nearly nude dancers. There were plain packages that looked like medicine. Some thin yellow envelopes were priced two shillings and six pence. Old French comic books hung on a string. A dirty blue bowl sat beside a black box, ink bottles, and rubber stamps. A few books had rude titles. Some cheap old newspapers had loud names like <em>The Torch</em> and <em>The Gong</em>.",
+    "llama-4-maverick": "The window displayed various items including photos of dancing girls, mysterious packages, yellow envelopes marked 'two-and-six', old French comic books, a blue china bowl, a black wood box, office supplies, books with suggestive titles, and old newspapers with bold names like <em>The Torch</em> and <em>The Gong</em>.",
+    "minimax-m2": "The window displayed various items. There were photos of dancing girls who were not fully dressed. Plain packages wrapped like medicine were there too. Sealed yellow paper envelopes had '2/6' written in black. Old French comic books hung on a string. A dirty blue bowl, black wooden box, ink bottles, and rubber stamps were visible. Some books had inappropriate titles. There were also old copies of strange newspapers with poor printing and exciting names like <em>The Torch</em> and <em>The Gong</em>."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "llama-4-maverick",
+      "rating": 0,
+      "updatedAt": "2025-10-30 11:13:32"
+    },
+    {
+      "spanId": "ch1-p3-s1",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:13:32"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 3957,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gpt-5",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "gpt-5",
+      "canonicalA": "gpt-5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3958,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gpt-5",
+      "modelB": "minimax-m2",
+      "result": "draw",
+      "keptModel": "gpt-5",
+      "canonicalA": "gpt-5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3959,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "claude-sonnet-4.5",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3960,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3961,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3962,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3963,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3964,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3965,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3966,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3967,
+      "spanId": "ch1-p3-s1",
+      "modelA": "deepseek-r1t2-chimera",
+      "modelB": "gpt-5",
+      "result": "a",
+      "keptModel": "deepseek-r1t2-chimera",
+      "canonicalA": "deepseek-r1t2-chimera",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3968,
+      "spanId": "ch1-p3-s1",
+      "modelA": "deepseek-r1t2-chimera",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "deepseek-r1t2-chimera",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3969,
+      "spanId": "ch1-p3-s1",
+      "modelA": "deepseek-r1t2-chimera",
+      "modelB": "gemini-2.5-pro",
+      "result": "a",
+      "keptModel": "deepseek-r1t2-chimera",
+      "canonicalA": "deepseek-r1t2-chimera",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3970,
+      "spanId": "ch1-p3-s1",
+      "modelA": "deepseek-r1t2-chimera",
+      "modelB": "llama-4-maverick",
+      "result": "a",
+      "keptModel": "deepseek-r1t2-chimera",
+      "canonicalA": "deepseek-r1t2-chimera",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3971,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gpt-5",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gpt-5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3972,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gpt-5",
+      "modelB": "gemini-2.5-pro",
+      "result": "a",
+      "keptModel": "gpt-5",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3973,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gpt-5",
+      "modelB": "llama-4-maverick",
+      "result": "a",
+      "keptModel": "gpt-5",
+      "canonicalA": "gpt-5",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3974,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-pro",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3975,
+      "spanId": "ch1-p3-s1",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "llama-4-maverick",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:13:32"
+    },
+    {
+      "id": 3976,
+      "spanId": "ch1-p3-s1",
+      "modelA": "gemini-2.5-pro",
+      "modelB": "llama-4-maverick",
+      "result": "a",
+      "keptModel": "gemini-2.5-pro",
+      "canonicalA": "gemini-2.5-pro",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:13:32"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 5,
+      "losses": 4,
+      "draws": 5,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 14,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 1,
+      "losses": 10,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 1,
+      "losses": 10,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 1,
+      "losses": 10,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 1,
+      "losses": 10,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-pro"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 2,
+      "tieGroupId": "gpt-5"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 2,
+      "tieGroupId": "gpt-5"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 11,
+      "losses": 1,
+      "draws": 2,
+      "tieGroupId": "gpt-5"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 0,
+      "wins": 0,
+      "losses": 14,
+      "draws": 0
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "gpt-5",
+      "representative": "gpt-5",
+      "models": [
+        "gpt-5",
+        "gpt-5-mini",
+        "minimax-m2"
+      ]
+    },
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "claude-sonnet-4.5",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-preview-09-2025",
+        "gpt-oss-20b",
+        "kimi-k2-0905-exacto"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-pro",
+      "representative": "gemini-2.5-pro",
+      "models": [
+        "gemini-2.5-pro",
+        "gemma-3-27b-it",
+        "glm-4.5-air",
+        "glm-4.6-exacto"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "minimax-m2"
+  ],
+  "note": null
+}

@@ -9,6 +9,7 @@ import {
   submitComparison,
   submitSpanNote,
 } from '../api/client';
+import { READONLY_MODE } from '../config';
 import type {
   ComparisonResult,
   EvaluationUpdateResponse,
@@ -81,7 +82,7 @@ export const useAppStore = create<AppState>((set, get) => ({
   spanSummaries: {},
   summariesLoading: false,
   summariesError: undefined,
-  showVotedOnly: false,
+  showVotedOnly: true,
   showFlaggedOnly: false,
   fetchSpans: async () => {
     set({ spansLoading: true, spanError: undefined });
@@ -157,6 +158,9 @@ export const useAppStore = create<AppState>((set, get) => ({
     }
   },
   recordComparison: async ({ spanId, modelA, modelB, result, keptModel }) => {
+    if (READONLY_MODE) {
+      return;
+    }
     const currentDetail = get().spanDetails[spanId];
     if (!currentDetail) {
       await get().refreshSpan(spanId);
@@ -193,6 +197,9 @@ export const useAppStore = create<AppState>((set, get) => ({
     }
   },
   updateSpanNote: async ({ spanId, note }) => {
+    if (READONLY_MODE) {
+      return;
+    }
     try {
       const response = await submitSpanNote(spanId, note);
       set((state) => ({

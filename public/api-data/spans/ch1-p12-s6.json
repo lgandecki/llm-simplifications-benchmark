@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p12-s6",
+    "originalHtml": "He stroked the cat, poked the fire, had his lunch served to him there.",
+    "originalText": "He stroked the cat, poked the fire, had his lunch served to him there.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He stroked the cat and poked the fire. His lunch was brought to him there.",
+    "claude-sonnet-4.5": "He stroked the cat, poked the fire, and ate his lunch there.",
+    "deepseek-r1t2-chimera": "He petted the cat. He poked the fire. He ate lunch there.",
+    "gemini-2.5-flash": "He stroked the cat. He poked the fire. He had his lunch there.",
+    "gemini-2.5-flash-preview-09-2025": "He stroked the cat and poked the fire. He was served his lunch there.",
+    "gemini-2.5-pro": "He stroked the cat and poked the fire. Then someone served him lunch there.",
+    "gemma-3-27b-it": "He petted the cat, adjusted the fire, and ate his lunch there.",
+    "glm-4.5-air": "He stroked the cat. He poked the fire. He had his lunch served to him there.",
+    "glm-4.6-exacto": "He stroked the cat. He poked the fire. His lunch was served to him there.",
+    "gpt-5": "He petted the cat. He poked the fire. Someone served him lunch there.",
+    "gpt-5-mini": "He stroked the cat. He poked the fire. Someone served him lunch there.",
+    "gpt-oss-20b": "He patted the cat. He poked the fire. He ate his lunch there.",
+    "grok-4-fast": "He stroked the cat. He poked the fire. He had his lunch served to him there.",
+    "kimi-k2-0905-exacto": "He stroked the cat and poked the fire. Then he ate his lunch there.",
+    "llama-4-maverick": "He stroked the cat, poked the fire, and had lunch.",
+    "minimax-m2": "He stroked the cat. He poked the fire. He had his lunch served to him there."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

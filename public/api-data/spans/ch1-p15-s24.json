@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p15-s24",
+    "originalHtml": "But altogether all that did not amount to much either in the way of gain or prospects; so that when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc> <Winnies-mother>her mother</Winnies-mother> could not help wondering, with a sigh and a glance towards the scullery, what would become of poor <Stevie>Stephen</Stevie> now.",
+    "originalText": "But altogether all that did not amount to much either in the way of gain or prospects; so that when Winnie announced her engagement to Mr. Verloc her mother could not help wondering, with a sigh and a glance towards the scullery, what would become of poor Stephen now.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "24"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "When <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> worried about what would happen to poor <Stevie>Stephen</Stevie>. She had little money or hope for his future.",
+    "claude-sonnet-4.5": "But all of this didn't bring in much money or offer good future opportunities. So when <Winnie-Verloc>Winnie</Winnie-Verloc> said she was engaged to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> couldn't help worrying. She sighed and looked toward the scullery, wondering what would happen to poor <Stevie>Stephen</Stevie> now.",
+    "deepseek-r1t2-chimera": "But all this work didn't offer much money or future opportunities. When <Winnie-Verloc>Winnie</Winnie-Verloc> said she would marry <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed. She looked towards the kitchen and couldn't help but worry: what would happen to poor <Stevie>Stephen</Stevie> now?",
+    "gemini-2.5-flash": "The work offered little money or future prospects. So, when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed. She looked towards the scullery, wondering what would happen to poor <Stevie>Stephen</Stevie> now.",
+    "gemini-2.5-flash-preview-09-2025": "The work offered little in the way of money or future prospects. When <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed and glanced toward the scullery, wondering what would become of poor <Stevie>Stephen</Stevie> now.",
+    "gemini-2.5-pro": "But the work did not offer much money or a good future. So when <Winnie-Verloc>Winnie</Winnie-Verloc> announced she was engaged to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed and wondered what would happen to poor <Stevie>Stephen</Stevie> now.",
+    "gemma-3-27b-it": "However, it didn't lead to much success or a better future. So when <Winnie-Verloc>Winnie</Winnie-Verloc> announced she was marrying <Mr-Verloc>Mr. Verloc</Mr-Verloc>, her mother worried about what would happen to poor <Stevie>Stephen</Stevie>.",
+    "glm-4.5-air": "But Stevie's work didn't provide much money or future opportunities. So when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> wondered with a sigh and a glance toward the scullery what would happen to poor <Stevie>Stephen</Stevie>.",
+    "glm-4.6-exacto": "All of this did not bring much money or hope for the future. So when <Winnie-Verloc>Winnie</Winnie-Verloc> said she was engaged to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed and looked toward the kitchen. She wondered what would happen to poor <Stevie>Stephen</Stevie> now.",
+    "gpt-5": "In the end, all that brought little money and no future. So when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed, glanced toward the kitchen, and worried about what would happen to poor <Stevie>Stephen</Stevie>.",
+    "gpt-5-mini": "None of that promised much money or future prospects. So when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed, looked toward the scullery, and wondered what would become of poor <Stevie>Stephen</Stevie>.",
+    "gpt-oss-20b": "But nothing else gave much benefit or hope. Because of that, when <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed and looked toward the scullery, wondering what would become of poor <Stevie>Stephen</Stevie> now.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "But all of that didn’t bring in much money or hope for the future. So when <Winnie-Verloc>Winnie</Winnie-Verloc> said she was marrying <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> sighed and looked toward the scullery, wondering what would happen to poor <Stevie>Stephen</Stevie> now.",
+    "llama-4-maverick": "When <Winnie-Verloc>Winnie</Winnie-Verloc> said she was going to marry <Mr-Verloc>Mr. Verloc</Mr-Verloc>, <Winnies-mother>her mother</Winnies-mother> worried about what would happen to poor <Stevie>Stevie</Stevie>.",
+    "minimax-m2": "\"But none of that brought much money or good job prospects. When <Winnie-Verloc>Winnie</Winnie-Verloc> announced her engagement to <Mr-Verloc>Mr. Verloc</Mr-Verloc> <Winnies-mother>her mother</Winnies-mother> wondered with a sigh and a glance towards the scullery what would happen to poor <Stevie>Stephen</Stevie> now.\""
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

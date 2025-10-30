@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p11-s1",
+    "originalHtml": "<Winnie-Verloc talking=\"true\"/>&apos;Of course, we&apos;ll take over your furniture, <Winnies-mother>mother</Winnies-mother>,&apos; <Winnie-Verloc>Winnie</Winnie-Verloc> had remarked.",
+    "originalText": "'Of course, we'll take over your furniture, mother,' Winnie had remarked.",
+    "chapterId": "1",
+    "paragraphId": "11",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "claude-sonnet-4.5": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "deepseek-r1t2-chimera": "<Winnie-Verloc talking='true'/>'We'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gemini-2.5-flash": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll take over your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gemini-2.5-flash-preview-09-2025": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gemini-2.5-pro": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gemma-3-27b-it": "<Winnie-Verloc talking='true'>'We will use your furniture,' Winnie said to her mother, <Winnies-mother>mother</Winnies-mother>.</Winnie-Verloc>",
+    "glm-4.5-air": "<Winnie-Verloc talking='true'/>'Of course, we'll take over your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "glm-4.6-exacto": "<Winnie-Verloc talking=\"true\"/>'We will take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gpt-5": "<Winnie-Verloc talking=\"true\"/>'Sure, we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "gpt-5-mini": "<Winnie-Verloc talking=\"true\"/> \"Of course we'll take your furniture, <Winnies-mother>mother</Winnies-mother>,\" said <Winnie-Verloc>Winnie</Winnie-Verloc>.",
+    "gpt-oss-20b": "<Winnie-Verloc talking=&#34;true&#34;/> 'Of course, we will take your furniture, mother,', <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "<Winnie-Verloc talking=\"true\"/>'Of course, we'll keep your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> had said.",
+    "llama-4-maverick": "<Winnie-Verloc talking=\"true\"/>We'll take your furniture, <Winnies-mother>mother</Winnies-mother>,' <Winnie-Verloc>Winnie</Winnie-Verloc> said.",
+    "minimax-m2": "<Winnie-Verloc talking=\"true\"/>Winnie said, 'Of course, we'll take over your furniture, <Winnies-mother>mother</Winnies-mother>.'"
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

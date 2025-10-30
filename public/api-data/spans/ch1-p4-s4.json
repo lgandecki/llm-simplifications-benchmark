@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p4-s4",
+    "originalHtml": "With their hands plunged deep in the side pockets of their coats, they dodged in sideways, one shoulder first, as if afraid to start the bell going.",
+    "originalText": "With their hands plunged deep in the side pockets of their coats, they dodged in sideways, one shoulder first, as if afraid to start the bell going.",
+    "chapterId": "1",
+    "paragraphId": "4",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "They had their hands deep in their coat pockets. They slipped in sideways, leading with one shoulder, as if they didn't want to ring the bell.",
+    "claude-sonnet-4.5": "They kept their hands deep in their coat pockets. They slipped in sideways, with one shoulder first. They seemed afraid to make the bell ring.",
+    "deepseek-r1t2-chimera": "They kept their hands deep in their coat pockets. They slipped in sideways, shoulder first, like they were scared to ring the bell.",
+    "gemini-2.5-flash": "With their hands deep in their coat pockets, they slipped in sideways, leading with one shoulder, as if trying not to ring the bell.",
+    "gemini-2.5-flash-preview-09-2025": "They kept their hands deep in their coat pockets. They entered sideways, one shoulder first, as if afraid the bell would ring.",
+    "gemini-2.5-pro": "They slipped in sideways with their hands deep in their coat pockets, as if they were afraid to make the bell ring.",
+    "gemma-3-27b-it": "They put their hands in their coat pockets and quickly went inside, turning their shoulders first. They seemed worried about ringing the bell.",
+    "glm-4.5-air": "Their hands were deep in their coat pockets. They quickly moved sideways into the place, leading with one shoulder. They seemed afraid the bell might ring.",
+    "glm-4.6-exacto": "They kept their hands deep in their coat pockets. They moved in sideways, with one shoulder first. They seemed afraid to ring the bell.",
+    "gpt-5": "They kept their hands deep in their coat pockets. They slipped in sideways, one shoulder first, as if they were afraid to ring the bell.",
+    "gpt-5-mini": "Their hands were deep in their coat pockets. They slipped in sideways with one shoulder first, as if they were afraid to ring the bell.",
+    "gpt-oss-20b": "They put their hands in their coat pockets and slipped sideways, one shoulder at a time, as if they didn't want the bell to ring.",
+    "grok-4-fast": "They put their hands deep into the side pockets of their coats. They slipped in sideways, leading with one shoulder. They did this as if afraid to make the bell ring.",
+    "kimi-k2-0905-exacto": "They slid in sideways, one shoulder first. Their hands stayed deep in their coat pockets, as if they didn't want to ring the bell.",
+    "llama-4-maverick": "They put their hands in their coat pockets and slipped in sideways, shoulder first, as if they were afraid to ring the bell.",
+    "minimax-m2": "They put their hands deep in their coat pockets and slipped in sideways, one shoulder first, as if trying not to ring the bell."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

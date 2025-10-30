@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s3",
+    "originalHtml": "Under our excellent system of compulsory education he had learned to read and write, notwithstanding the unfavourable aspect of the lower lip.",
+    "originalText": "Under our excellent system of compulsory education he had learned to read and write, notwithstanding the unfavourable aspect of the lower lip.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "3"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Despite his unattractive lower lip, he had learned to read and write through the compulsory school system.",
+    "claude-sonnet-4.5": "He learned to read and write at school, despite the problem with his lower lip.",
+    "deepseek-r1t2-chimera": "He learned to read and write because of the good required schooling system. This happened even though he had a problem with his lower lip.",
+    "gemini-2.5-flash": "Even with his lower lip looking bad, he learned to read and write through our good required schooling.",
+    "gemini-2.5-flash-preview-09-2025": "Thanks to our excellent system of mandatory education, he learned how to read and write, despite the unfavorable way his lower lip looked.",
+    "gemini-2.5-pro": "He learned to read and write because school was required, despite the way his lower lip looked.",
+    "gemma-3-27b-it": "He learned to read and write because of our good schools, even though his lip drooped.",
+    "glm-4.5-air": "Under our excellent required education system, he learned to read and write, even with his unattractive lower lip.",
+    "glm-4.6-exacto": "Thanks to our great education system, he learned to read and write. This was true even though his lower lip looked odd.",
+    "gpt-5": "Because of compulsory schooling, he learned to read and write, despite the problem with his lower lip.",
+    "gpt-5-mini": "He learned to read and write thanks to our compulsory schooling. His odd lower lip did not stop him.",
+    "gpt-oss-20b": "He learned to read and write in our good school system, even though his lower lip looked unattractive.",
+    "grok-4-fast": "Our excellent required education system taught him to read and write. This happened despite the bad look of his lower lip.",
+    "kimi-k2-0905-exacto": "Thanks to mandatory schooling, he learned to read and write. This happened even though his lower lip looked unusual.",
+    "llama-4-maverick": "He learned to read and write because of our good compulsory education system.",
+    "minimax-m2": "He learned to read and write at our good school, even though his lower lip looked bad."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

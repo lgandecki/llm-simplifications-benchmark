@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s22",
+    "originalHtml": "The gentlemen tipped him a shilling now and then.",
+    "originalText": "The gentlemen tipped him a shilling now and then.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "22"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The gentlemen sometimes gave him a shilling as a tip.",
+    "claude-sonnet-4.5": "The gentlemen sometimes gave him a shilling as a tip.",
+    "deepseek-r1t2-chimera": "The gentlemen gave him a coin sometimes.",
+    "gemini-2.5-flash": "The gentlemen sometimes gave him a shilling.",
+    "gemini-2.5-flash-preview-09-2025": "The men occasionally gave him money as tips.",
+    "gemini-2.5-pro": "Sometimes the gentlemen gave him a coin.",
+    "gemma-3-27b-it": "Sometimes, the men gave him a small coin.",
+    "glm-4.5-air": "The gentlemen sometimes gave him a small tip.",
+    "glm-4.6-exacto": "The men sometimes gave him a shilling.",
+    "gpt-5": "The men sometimes gave him a shilling.",
+    "gpt-5-mini": "Sometimes the gentlemen gave him a shilling.",
+    "gpt-oss-20b": "The men gave him a shilling sometimes.",
+    "grok-4-fast": "The gentlemen sometimes gave him a shilling as a tip.",
+    "kimi-k2-0905-exacto": "The gentlemen sometimes gave him a shilling.",
+    "llama-4-maverick": "The gentlemen sometimes gave him a shilling as a tip.",
+    "minimax-m2": "The gentlemen sometimes gave him some money."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

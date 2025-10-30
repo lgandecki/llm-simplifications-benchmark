@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p16-s3",
+    "originalHtml": "The furniture was disposed to the best advantage all over the house, but <Winnies-mother>Mrs. Verloc&apos;s mother</Winnies-mother> was confined to two back rooms on the first floor.",
+    "originalText": "The furniture was disposed to the best advantage all over the house, but Mrs. Verloc's mother was confined to two back rooms on the first floor.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "3"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The furniture was arranged throughout the house to look its best. However, <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> was kept in two back rooms on the first floor.",
+    "claude-sonnet-4.5": "The furniture was placed throughout the house. But <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in two back rooms on the first floor.",
+    "deepseek-r1t2-chimera": "The furniture was arranged throughout the house to maximize space. However, <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> was limited to two back rooms on the first floor.",
+    "gemini-2.5-flash": "The furniture was arranged well throughout the house, but <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> was limited to two back rooms on the first floor.",
+    "gemini-2.5-flash-preview-09-2025": "The furniture was arranged well throughout the whole house. But <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> was limited to two back rooms on the first floor.",
+    "gemini-2.5-pro": "The furniture was arranged nicely all over the house, but <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in two back rooms on the first floor.",
+    "gemma-3-27b-it": "The furniture was arranged nicely throughout the house. However, <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in two rooms at the back of the first floor.",
+    "glm-4.5-air": "The furniture was set up in the best spots throughout the house, but <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> could only stay in two back rooms on the first floor.",
+    "glm-4.6-exacto": "The furniture was placed nicely throughout the house. However, <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in two back rooms on the first floor.",
+    "gpt-5": "The furniture was arranged well throughout the house. But <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> was limited to two back rooms on the first floor.",
+    "gpt-5-mini": "The furniture was arranged well throughout the house. <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> had to stay in two back rooms on the first floor.",
+    "gpt-oss-20b": "They arranged the furniture well throughout the house, but Mrs. Verloc's mother was kept in just two back rooms on the first floor.",
+    "grok-4-fast": "The furniture was arranged in the best way all over the house. But <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in only two back rooms on the first floor.",
+    "kimi-k2-0905-exacto": "The furniture was arranged nicely throughout the house. Mrs. Verloc's mother stayed in two back rooms upstairs.",
+    "llama-4-maverick": "The furniture was spread throughout the house, but <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> stayed in two rooms on the first floor at the back.",
+    "minimax-m2": "The furniture was arranged well throughout the house, but <Winnies-mother>Mrs. Verloc's mother</Winnies-mother> could only use two back rooms on the second floor."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

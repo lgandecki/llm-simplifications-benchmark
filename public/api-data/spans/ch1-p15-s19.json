@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s19",
+    "originalHtml": "But his father&apos;s friend, of course, dismissed him summarily as likely to ruin his business.",
+    "originalText": "But his father's friend, of course, dismissed him summarily as likely to ruin his business.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "19"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Of course, his father's friend fired him right away because he thought the boy would damage his business.",
+    "claude-sonnet-4.5": "But his father's friend fired him right away because he thought he would ruin the business.",
+    "deepseek-r1t2-chimera": "But his father's friend fired him right away because he could ruin the business.",
+    "gemini-2.5-flash": "But his father's friend, of course, fired him immediately, believing he would ruin the business.",
+    "gemini-2.5-flash-preview-09-2025": "But his father's friend, of course, fired him immediately because he was likely to ruin the business.",
+    "gemini-2.5-pro": "His father's friend fired him immediately, worried he would ruin the business.",
+    "gemma-3-27b-it": "But his father's friend fired him quickly, fearing he would cause problems for the business.",
+    "glm-4.5-air": "But his father's friend immediately fired him because he thought the boy might ruin the business. Of course, this was expected.",
+    "glm-4.6-exacto": "But his father's friend quickly fired him. He thought Stevie would ruin his business.",
+    "gpt-5": "But his father's friend fired him at once. The friend thought the boy would ruin the business.",
+    "gpt-5-mini": "His father's friend, of course, immediately fired him. He thought the boy would ruin the business.",
+    "gpt-oss-20b": "But his father's friend quickly said he would probably ruin the business.",
+    "grok-4-fast": "But his father's friend fired him at once. He thought Stevie would ruin his business.",
+    "kimi-k2-0905-exacto": "But his father's friend quickly fired him. He thought the boy would ruin the business.",
+    "llama-4-maverick": "His father's friend fired him right away, worried he would hurt the business.",
+    "minimax-m2": "But his father's friend, of course, fired him immediately because he might ruin the business."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

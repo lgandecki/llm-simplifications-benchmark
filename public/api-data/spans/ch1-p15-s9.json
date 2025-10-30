@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s9",
+    "originalHtml": "However, he never had any fits (which was encouraging); and before the natural outbursts of impatience on the part of his father he could always, in his childhood&apos;s days, run for protection behind the short skirts of his sister <Winnie-Verloc>Winnie</Winnie-Verloc>.",
+    "originalText": "However, he never had any fits (which was encouraging); and before the natural outbursts of impatience on the part of his father he could always, in his childhood's days, run for protection behind the short skirts of his sister Winnie.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "9"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He never had fits, which was good. When his father got impatient with him as a child, he could always run and hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>.",
+    "claude-sonnet-4.5": "However, he never had any fits, which was encouraging. When his father got impatient with him as a child, he would run and hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>.",
+    "deepseek-r1t2-chimera": "However, he never had any seizures, which was good. When his father got angry, he would run and hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>. He did this often as a child.",
+    "gemini-2.5-flash": "He never had any fits, which was encouraging. As a child, he could always run to hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>'s short skirts when his father became impatient.",
+    "gemini-2.5-flash-preview-09-2025": "He never had any fits, which was encouraging. When he was a child, whenever his father became impatient, he could always run for protection behind the short skirts of his sister <Winnie-Verloc>Winnie</Winnie-Verloc>.",
+    "gemini-2.5-pro": "He never had any fits, which was encouraging. As a child, when his father became impatient, he would always run to his sister <Winnie-Verloc>Winnie</Winnie-Verloc> for protection.",
+    "gemma-3-27b-it": "He never had seizures, which was good. When his father got angry, he could always hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc> when he was young.",
+    "glm-4.5-air": "He never had any fits, which was encouraging. When his father became impatient, he could always run to his sister <Winnie-Verloc>Winnie</Winnie-Verloc> for protection as a child.",
+    "glm-4.6-exacto": "He never had fits, which was a good sign. When he was a child, he could always run to his sister <Winnie-Verloc>Winnie</Winnie-Verloc> for protection when his father got impatient.",
+    "gpt-5": "He never had seizures. That was a relief. As a child, when his father lost patience, he would always run to his sister <Winnie-Verloc>Winnie</Winnie-Verloc> for protection.",
+    "gpt-5-mini": "He never had any fits, which was reassuring. As a child, when his father grew impatient, he would run to hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>'s short skirts.",
+    "gpt-oss-20b": "However, he never had any fits, which was encouraging. During his childhood, when his father would get impatient, he could always run for protection behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>'s short skirts.",
+    "grok-4-fast": "But he never had any fits. That was encouraging. During his childhood, he could always run for protection behind the short skirts of his sister <Winnie-Verloc>Winnie</Winnie-Verloc> when his father lost patience.",
+    "kimi-k2-0905-exacto": "He never had fits, which was good. When his father lost patience, he could run to his sister <Winnie-Verloc>Winnie</Winnie-Verloc> for help.",
+    "llama-4-maverick": "He never had fits, which was a good sign. When his father got impatient, <Winnie-Verloc>Winnie</Winnie-Verloc> would protect him by letting him hide behind her skirts when he was a child.",
+    "minimax-m2": "He never had seizures, which was good. When his father got angry, he would quickly hide behind his sister <Winnie-Verloc>Winnie</Winnie-Verloc>'s skirts for safety."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

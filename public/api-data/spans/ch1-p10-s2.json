@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p10-s2",
+    "originalHtml": "From her life&apos;s experience gathered in various &apos;business houses&apos; the good woman had taken into her retirement an ideal of gentlemanliness as exhibited by the patrons of private-saloon bars.",
+    "originalText": "From her life's experience gathered in various 'business houses' the good woman had taken into her retirement an ideal of gentlemanliness as exhibited by the patrons of private-saloon bars.",
+    "chapterId": "1",
+    "paragraphId": "10",
+    "sentenceId": "2"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "The woman had worked in various businesses throughout her life. When she retired, she held an idea of what a gentleman was. This idea came from the men she had seen at private bars.",
+    "claude-sonnet-4.5": "From her years working in different businesses, the woman had learned what a gentleman should be like. Her idea came from watching customers in private bar rooms.",
+    "deepseek-r1t2-chimera": "The good woman had worked in different bars. From this experience, she formed an idea of what makes a true gentleman. She based this on how men behaved in fancy private bars.",
+    "gemini-2.5-flash": "She had worked in many 'business houses' during her life. Because of this, she developed a clear idea of what a gentleman was. She based this idea on the men she saw in private bars, and she kept this view even after she retired.",
+    "gemini-2.5-flash-preview-09-2025": "The woman had worked in many 'business houses.' Because of this life experience, her definition of a gentleman was based on the customers she had seen in private saloon bars.",
+    "gemini-2.5-pro": "She had an idea of what a perfect gentleman was from her experience working in various places. Her idea was based on the customers she saw in private bars.",
+    "gemma-3-27b-it": "From her work experience, Winnie's mother believed a true gentleman was like the customers she saw in private bars. She formed this idea before she retired.",
+    "glm-4.5-air": null,
+    "glm-4.6-exacto": "The good woman learned about gentlemanliness from her experiences in different 'business houses'. She observed this ideal in the men who visited private-saloon bars.",
+    "gpt-5": "She had experience in various 'business houses'. She carried into retirement an idea of what a gentleman is, based on the customers of private saloon bars.",
+    "gpt-5-mini": "She had worked in many different businesses. When she retired, she kept an idea of gentlemanliness based on the men who visited private saloon bars.",
+    "gpt-oss-20b": "She learned the way of being a good gentleman from many business places and took this idea into her retirement.",
+    "grok-4-fast": "She had worked in many 'business houses' during her life. From that experience, she retired with an idea of what a gentleman is like. This idea came from how customers acted in private bar rooms.",
+    "kimi-k2-0905-exacto": "She had worked in many places and learned what a gentleman should be like. In her mind, the perfect gentleman was the kind of man you saw in private-saloon bars.",
+    "llama-4-maverick": "The woman had worked in many 'business houses' and had formed an idea of what a gentleman should be like based on the customers in private bars.",
+    "minimax-m2": "From her work experience in various stores, the good woman brought with her into retirement an idea of what a gentleman should be like, based on the customers she saw in fancy bars."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s10",
+    "originalHtml": "On the other hand, he might have been suspected of hiding a fund of reckless naughtiness.",
+    "originalText": "On the other hand, he might have been suspected of hiding a fund of reckless naughtiness.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "10"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "On the other hand, people might have thought he was secretly mischievous and reckless.",
+    "claude-sonnet-4.5": "On the other hand, people might have thought he was secretly wild and badly behaved.",
+    "deepseek-r1t2-chimera": "On the other hand, people might have thought he hid a lot of wild mischief.",
+    "gemini-2.5-flash": "However, people might have thought he was secretly very wild and naughty.",
+    "gemini-2.5-flash-preview-09-2025": "On the other hand, people might have suspected he was secretly very reckless and naughty.",
+    "gemini-2.5-pro": "On the other hand, some people might have suspected he was secretly very naughty and wild.",
+    "gemma-3-27b-it": "He might have seemed to be hiding a mischievous side.",
+    "glm-4.5-air": "But people might have thought he was hiding a lot of wild mischief.",
+    "glm-4.6-exacto": "But some might have thought he was secretly very naughty.",
+    "gpt-5": "But some people might think he secretly had a lot of reckless mischief.",
+    "gpt-5-mini": "But people might have thought he was hiding a lot of reckless mischief.",
+    "gpt-oss-20b": "However, people might think he was hiding a lot of reckless mischief.",
+    "grok-4-fast": "On the other hand, people might suspect he was hiding a lot of wild mischief.",
+    "kimi-k2-0905-exacto": "He might have seemed to be secretly very naughty.",
+    "llama-4-maverick": "People might have thought that he was hiding a mean streak.",
+    "minimax-m2": "But people might have thought he was hiding a lot of bad behavior."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

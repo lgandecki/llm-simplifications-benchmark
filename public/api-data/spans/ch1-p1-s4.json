@@ -1,0 +1,497 @@
+{
+  "span": {
+    "id": "ch1-p1-s4",
+    "originalHtml": "And, moreover, <Winnie-Verloc>his wife</Winnie-Verloc> was in charge of <Stevie>his brother-in-law</Stevie>.",
+    "originalText": "And, moreover, his wife was in charge of his brother-in-law.",
+    "chapterId": "1",
+    "paragraphId": "1",
+    "sentenceId": "4"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Winnie-Verloc>His wife</Winnie-Verloc> looked after <Stevie>his brother-in-law</Stevie>.",
+    "claude-sonnet-4.5": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> looked after <Stevie>his brother-in-law</Stevie>.",
+    "deepseek-r1t2-chimera": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> watched over <Stevie>his brother-in-law</Stevie>.",
+    "gemini-2.5-flash": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> was responsible for <Stevie>his brother-in-law</Stevie>.",
+    "gemini-2.5-flash-preview-09-2025": "<Winnie-Verloc>His wife</Winnie-Verloc> was also looking after <Stevie>his brother-in-law</Stevie>.",
+    "gemini-2.5-pro": "<Winnie-Verloc>His wife</Winnie-Verloc> also looked after <Stevie>his brother-in-law</Stevie>.",
+    "gemma-3-27b-it": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> was watching <Stevie>his brother-in-law</Stevie>.",
+    "glm-4.5-air": "And also <Winnie-Verloc>his wife</Winnie-Verloc> looked after <Stevie>his brother-in-law</Stevie>.",
+    "glm-4.6-exacto": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> was responsible for <Stevie>his brother-in-law</Stevie>.",
+    "gpt-5": "Also, <Winnie-Verloc>his wife</Winnie-Verloc> was in charge of <Stevie>his brother-in-law</Stevie>.",
+    "gpt-5-mini": "<Winnie-Verloc>His wife</Winnie-Verloc> was in charge of <Stevie>his brother-in-law</Stevie>.",
+    "gpt-oss-20b": "And so this.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "Besides, his wife looked after his brother-in-law.",
+    "llama-4-maverick": "<Winnie-Verloc>His wife</Winnie-Verloc> was also in charge of <Stevie>his brother-in-law</Stevie>.",
+    "minimax-m2": "<Winnie-Verloc>his wife</Winnie-Verloc> was also responsible for <Stevie>his brother-in-law</Stevie>."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "claude-haiku-4.5",
+      "rating": 1,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gpt-5-mini",
+      "rating": 1,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "gpt-oss-20b",
+      "rating": 0,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    },
+    {
+      "spanId": "ch1-p1-s4",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 10:01:00"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 2665,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2666,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2667,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2668,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2669,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2670,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2671,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2672,
+      "spanId": "ch1-p1-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gemini-2.5-pro",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2673,
+      "spanId": "ch1-p1-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2674,
+      "spanId": "ch1-p1-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "minimax-m2",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2675,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2676,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2677,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2678,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-sonnet-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "claude-sonnet-4.5",
+      "canonicalA": "claude-sonnet-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2679,
+      "spanId": "ch1-p1-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2680,
+      "spanId": "ch1-p1-s4",
+      "modelA": "gemini-2.5-flash-preview-09-2025",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash-preview-09-2025",
+      "canonicalA": "gemini-2.5-flash-preview-09-2025",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 10:01:00"
+    },
+    {
+      "id": 2681,
+      "spanId": "ch1-p1-s4",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 10:01:00"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 1,
+      "wins": 1,
+      "losses": 12,
+      "draws": 1,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 1,
+      "wins": 1,
+      "losses": 12,
+      "draws": 1,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 2,
+      "wins": 7,
+      "losses": 0,
+      "draws": 7,
+      "tieGroupId": "claude-sonnet-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 3,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 3,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 2,
+      "wins": 3,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 3,
+      "losses": 8,
+      "draws": 3,
+      "tieGroupId": "gemini-2.5-flash-preview-09-2025"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 0,
+      "wins": 0,
+      "losses": 14,
+      "draws": 0
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "claude-sonnet-4.5",
+      "representative": "claude-sonnet-4.5",
+      "models": [
+        "claude-sonnet-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash",
+        "gemma-3-27b-it",
+        "glm-4.5-air",
+        "glm-4.6-exacto",
+        "gpt-5",
+        "kimi-k2-0905-exacto"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash-preview-09-2025",
+      "representative": "gemini-2.5-flash-preview-09-2025",
+      "models": [
+        "gemini-2.5-flash-preview-09-2025",
+        "gemini-2.5-pro",
+        "llama-4-maverick",
+        "minimax-m2"
+      ]
+    },
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "gpt-5-mini"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "note": null
+}

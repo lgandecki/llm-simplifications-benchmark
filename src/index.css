@@ -406,6 +406,11 @@ button {
   white-space: nowrap;
 }
 
+.book-button {
+  white-space: nowrap;
+  margin-top: 0.25rem;
+}
+
 .copy-button.copied {
   background: #dcfce7;
   border-color: #22c55e;
@@ -588,8 +593,15 @@ button {
 }
 
 .ranking-rows.disabled {
-  opacity: 0.5;
-  pointer-events: none;
+  opacity: 0.55;
+}
+
+.ranking-rows.disabled .ranking-card {
+  cursor: default;
+}
+
+.ranking-rows.disabled .ranking-card:hover {
+  transform: none;
 }
 
 .ranking-row {
@@ -986,6 +998,27 @@ button {
 
 .import-error {
   margin-top: -0.25rem;
+}
+
+.readonly-banner {
+  margin: 0.75rem 0 1rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.6rem;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.85rem;
+}
+
+.readonly-note {
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.span-note-section textarea[readonly] {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+  color: #475569;
 }
 
 @media (max-width: 960px) {

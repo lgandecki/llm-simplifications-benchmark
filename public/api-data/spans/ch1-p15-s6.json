@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s6",
+    "originalHtml": "When led away by a grave and protecting policeman, it would often become apparent that poor <Stevie>Stevie</Stevie> had forgotten his address&#x2014;at least for a time.",
+    "originalText": "When led away by a grave and protecting policeman, it would often become apparent that poor Stevie had forgotten his address—at least for a time.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "When a kind policeman led <Stevie>Stevie</Stevie> away, it would often turn out that <Stevie>Stevie</Stevie> had forgotten his address, at least for a while.",
+    "claude-sonnet-4.5": "When a serious policeman led him away, it often became clear that poor <Stevie>Stevie</Stevie> had forgotten his address, at least for a while.",
+    "deepseek-r1t2-chimera": "When a serious policeman led Stevie away, people often realized that poor <Stevie>Stevie</Stevie> had forgotten his address. Sometimes, he forgot it for a while.",
+    "gemini-2.5-flash": "When a serious policeman took him away, it was often clear that poor <Stevie>Stevie</Stevie> had forgotten his address, at least for a while.",
+    "gemini-2.5-flash-preview-09-2025": "Policemen sometimes led poor <Stevie>Stevie</Stevie> away. When this happened, people often realized he had forgotten his address—at least for a while.",
+    "gemini-2.5-pro": "When a serious policeman led him away, it often became clear that <Stevie>Stevie</Stevie> had forgotten his address for a little while.",
+    "gemma-3-27b-it": "When a serious and helpful policeman led <Stevie>Stevie</Stevie> away, it often became clear that he had forgotten where he lived, at least for a short time.",
+    "glm-4.5-air": "A serious policeman would help <Stevie>Stevie</Stevie>. Then people would notice he had forgotten his address—at least for a while.",
+    "glm-4.6-exacto": "When a serious policeman led him away, it often became clear that poor <Stevie>Stevie</Stevie> had forgotten his address, at least for a while.",
+    "gpt-5": "When a serious, protective policeman led him away, it often became clear that poor <Stevie>Stevie</Stevie> had forgotten his address. At least for a while.",
+    "gpt-5-mini": "A serious, protective policeman would sometimes lead him away. Then it often became clear that poor <Stevie>Stevie</Stevie> had forgotten his address for a while.",
+    "gpt-oss-20b": "When a serious, protective policeman took him away, it was clear that poor <Stevie>Stevie</Stevie> had sometimes forgotten his address.",
+    "grok-4-fast": "When a serious and protective policeman led him away, it often became clear that poor <Stevie>Stevie</Stevie> had forgotten his address. This lasted at least for a time.",
+    "kimi-k2-0905-exacto": "A serious police officer would take <Stevie>Stevie</Stevie> away, and then everyone saw he had forgotten his address for a while.",
+    "llama-4-maverick": "When a serious policeman took <Stevie>Stevie</Stevie> away, it was clear he had forgotten where he lived.",
+    "minimax-m2": "When a kind police officer took <Stevie>Stevie</Stevie> away, people often found out he had forgotten his address."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

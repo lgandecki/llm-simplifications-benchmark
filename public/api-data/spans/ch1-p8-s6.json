@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p8-s6",
+    "originalHtml": "He found at home the ease of his body and the peace of his conscience, together with <Winnie-Verloc>Mrs. Verloc&apos;s</Winnie-Verloc> wifely attentions and <Winnies-mother>Mrs. Verloc&apos;s mother&apos;s</Winnies-mother> deferential regard.",
+    "originalText": "He found at home the ease of his body and the peace of his conscience, together with Mrs. Verloc's wifely attentions and Mrs. Verloc's mother's deferential regard.",
+    "chapterId": "1",
+    "paragraphId": "8",
+    "sentenceId": "6"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He found comfort and peace at home. He also enjoyed the care of <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and the respectful treatment from <Winnies-mother>Mrs. Verloc's mother</Winnies-mother>.",
+    "claude-sonnet-4.5": "He found comfort and a clear conscience at home. He also enjoyed <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care as a wife and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respect.",
+    "deepseek-r1t2-chimera": "He found comfort for his body and peace of mind at home. He also enjoyed his wife <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respectful attention.",
+    "gemini-2.5-flash": "At home, he found physical comfort and peace of mind, along with <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> wifely care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respect.",
+    "gemini-2.5-flash-preview-09-2025": "At home, he was comfortable, felt peaceful in his conscience, and received attention from <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and respect from <Winnies-mother>Mrs. Verloc's mother</Winnies-mother>.",
+    "gemini-2.5-pro": "He was comfortable in his body and had a clear conscience at home. He also received <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> wifely care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respect.",
+    "gemma-3-27b-it": "He was comfortable at home, both physically and mentally. He also enjoyed <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care as a wife and the respect of <Winnies-mother>Mrs. Verloc's mother</Winnies-mother>.",
+    "glm-4.5-air": "He found at home physical comfort, peace of mind, <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care, and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respectful treatment.",
+    "glm-4.6-exacto": "He felt comfortable and calm at home. He also enjoyed <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respect.",
+    "gpt-5": "At home, he felt physically comfortable and at peace. He also had <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respect.",
+    "gpt-5-mini": "At home he had physical comfort and peace of mind. He also had <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respectful attention.",
+    "gpt-oss-20b": "At home he felt relaxed and at peace. He also got care from <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> and respect from <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother>.",
+    "grok-4-fast": null,
+    "kimi-k2-0905-exacto": "At home, his body was comfortable and his mind was at peace. <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> cared for him kindly, and <Winnies-mother>her mother</Winnies-mother> showed him respect.",
+    "llama-4-maverick": "At home, he felt relaxed and at peace with himself. He received caring attention from <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> and respectful treatment from <Winnies-mother>his mother-in-law</Winnies-mother>.",
+    "minimax-m2": "\"He found at home physical comfort and a clear conscience, along with <Winnie-Verloc>Mrs. Verloc's</Winnie-Verloc> wife's care and <Winnies-mother>Mrs. Verloc's mother's</Winnies-mother> respectful attention.\""
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

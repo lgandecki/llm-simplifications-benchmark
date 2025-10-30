@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p15-s15",
+    "originalHtml": "<Stevie>Stevie</Stevie> did not seem to derive any personal gratification from what he had done.",
+    "originalText": "Stevie did not seem to derive any personal gratification from what he had done.",
+    "chapterId": "1",
+    "paragraphId": "15",
+    "sentenceId": "15"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Stevie>Stevie</Stevie> did not seem pleased by what he had done.",
+    "claude-sonnet-4.5": "<Stevie>Stevie</Stevie> did not seem to enjoy what he had done.",
+    "deepseek-r1t2-chimera": "<Stevie>Stevie</Stevie> didn't seem to feel happy about what he did.",
+    "gemini-2.5-flash": "<Stevie>Stevie</Stevie> did not seem to enjoy what he had done.",
+    "gemini-2.5-flash-preview-09-2025": "<Stevie>Stevie</Stevie> did not seem pleased by what he had done.",
+    "gemini-2.5-pro": "<Stevie>Stevie</Stevie> didn't seem to enjoy what he had done.",
+    "gemma-3-27b-it": "<Stevie>Stevie</Stevie> didn't seem happy with what he did.",
+    "glm-4.5-air": "<Stevie>Stevie</Stevie> didn't seem to enjoy what he had done.",
+    "glm-4.6-exacto": "<Stevie>Stevie</Stevie> did not seem to enjoy what he had done.",
+    "gpt-5": "<Stevie>Stevie</Stevie> didn't seem to get any pleasure from what he did.",
+    "gpt-5-mini": "<Stevie>Stevie</Stevie> didn't seem to get any pleasure from what he had done.",
+    "gpt-oss-20b": "<Stevie>Stevie</Stevie> didn't seem to enjoy what he did.",
+    "grok-4-fast": "<Stevie>Stevie</Stevie> did not seem to get any personal pleasure from what he had done.",
+    "kimi-k2-0905-exacto": "<Stevie>Stevie</Stevie> didn’t seem happy about what he had done.",
+    "llama-4-maverick": "<Stevie>Stevie</Stevie> didn't seem happy with what he had done.",
+    "minimax-m2": "<Stevie>Stevie</Stevie> didn't seem happy about what he had done."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

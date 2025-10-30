@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p6-s7",
+    "originalHtml": "Now and then it happened that one of the faded, yellow dancing girls would get sold to an amateur, as though she had been alive and young.",
+    "originalText": "Now and then it happened that one of the faded, yellow dancing girls would get sold to an amateur, as though she had been alive and young.",
+    "chapterId": "1",
+    "paragraphId": "6",
+    "sentenceId": "7"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "Sometimes a faded, yellow picture of a dancing girl would be sold to someone as if it were real and fresh.",
+    "claude-sonnet-4.5": "Sometimes one of the old, yellow dancing girls was sold to a buyer, as if she were alive and young.",
+    "deepseek-r1t2-chimera": "Occasionally, one of the faded yellow dancing girls was sold to an amateur. It was as if she were still alive and young.",
+    "gemini-2.5-flash": "Occasionally, an amateur would buy a faded, yellow picture of a dancing girl, treating it as if she were alive and young.",
+    "gemini-2.5-flash-preview-09-2025": "Sometimes, one of the faded, yellow dancing girls was sold to an amateur, as if she were alive and young.",
+    "gemini-2.5-pro": "Sometimes, an amateur would buy one of the faded, yellow dancing girls, as if it were actually alive and young.",
+    "gemma-3-27b-it": "Sometimes, someone would buy one of the old, yellow paper dolls, as if it were a real, young woman.",
+    "glm-4.5-air": "Sometimes, a customer would buy one of the old yellow dancing girls, as if she were young and alive.",
+    "glm-4.6-exacto": "Sometimes one of the old, worn-out dancing girls would be sold to a buyer. It was as if she were still alive and young.",
+    "gpt-5": "Sometimes an amateur bought one of the faded, yellow dancing girls, as if she were alive and young.",
+    "gpt-5-mini": "Sometimes one of the faded yellow dancing girls was sold to a casual buyer. The buyer treated her as if she were alive and young.",
+    "gpt-oss-20b": "Sometimes, a worn, yellow dancer would be sold to a beginner, as if she were still alive and young.",
+    "grok-4-fast": "Sometimes, one of the faded, yellow dancing girls would get sold to an amateur. It was as if she had been alive and young.",
+    "kimi-k2-0905-exacto": "Sometimes a faded, yellow picture of a dancer was bought by a hobbyist. It felt as if she were alive and young.",
+    "llama-4-maverick": "Sometimes, one of the old dancing girls would be sold to a collector, as if she were still alive and young.",
+    "minimax-m2": "Sometimes one of the old yellow dancing dolls was sold to a beginner, even though it looked worn out."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

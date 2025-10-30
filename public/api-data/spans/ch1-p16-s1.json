@@ -1,0 +1,143 @@
+{
+  "span": {
+    "id": "ch1-p16-s1",
+    "originalHtml": "It appeared that <Mr-Verloc>Mr. Verloc</Mr-Verloc> was ready to take him over together with <Winnies-mother>his wife&apos;s mother</Winnies-mother> and with the furniture, which was the whole visible fortune of the family.",
+    "originalText": "It appeared that Mr. Verloc was ready to take him over together with his wife's mother and with the furniture, which was the whole visible fortune of the family.",
+    "chapterId": "1",
+    "paragraphId": "16",
+    "sentenceId": "1"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was willing to take him in. He would also take <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was all the family owned.",
+    "claude-sonnet-4.5": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was willing to take him in, along with <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was all the family owned.",
+    "deepseek-r1t2-chimera": "It seemed like <Mr-Verloc>Mr. Verloc</Mr-Verloc> was willing to take care of him. He would also take <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was the family's only valuable belongings.",
+    "gemini-2.5-flash": "It seemed <Mr-Verloc>Mr. Verloc</Mr-Verloc> was prepared to take him in. He also planned to take <Winnies-mother>his wife's mother</Winnies-mother> and the furniture, which was the family's only visible wealth.",
+    "gemini-2.5-flash-preview-09-2025": "It seemed that <Mr-Verloc>Mr. Verloc</Mr-Verloc> was ready to take him, <Winnies-mother>his wife's mother</Winnies-mother>, and the furniture. The furniture was the family's only visible wealth.",
+    "gemini-2.5-pro": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was apparently ready to take in the boy, <Winnies-mother>his wife's mother</Winnies-mother>, and the furniture, which was all the family really owned.",
+    "gemma-3-27b-it": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> was willing to support <Winnies-mother>his wife's mother</Winnies-mother> and Stephen, as well as keep their furniture. This was all the family owned.",
+    "glm-4.5-air": "It was clear that <Mr-Verloc>Mr. Verloc</Mr-Verloc> was willing to take him along with <Winnies-mother>his wife's mother</Winnies-mother> and the furniture, which represented all their family's wealth.",
+    "glm-4.6-exacto": null,
+    "gpt-5": "It seemed <Mr-Verloc>Mr. Verloc</Mr-Verloc> would take him in, along with <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was the family's only property.",
+    "gpt-5-mini": "It seemed that <Mr-Verloc>Mr. Verloc</Mr-Verloc> would take him in, along with <Winnies-mother>his mother-in-law</Winnies-mother> and the furniture. The furniture was the family's only visible wealth.",
+    "gpt-oss-20b": "It looked like <Mr-Verloc>Mr. Verloc</Mr-Verloc> was ready to take him along with <Winnies-mother>his wife's mother</Winnies-mother> and the furniture, which was the family's only visible wealth.",
+    "grok-4-fast": "It seemed that <Mr-Verloc>Mr. Verloc</Mr-Verloc> was ready to take him in. This included <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was the family's only visible wealth.",
+    "kimi-k2-0905-exacto": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> seemed willing to take him, along with <Winnies-mother>his wife's mother</Winnies-mother> and the furniture. The furniture was the family's only visible wealth.",
+    "llama-4-maverick": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> seemed ready to support him, his wife's mother, and the family furniture, which was their entire visible wealth.",
+    "minimax-m2": "<Mr-Verloc>Mr. Verloc</Mr-Verloc> seemed ready to take care of him and <Winnies-mother>his wife's mother</Winnies-mother>, plus their furniture, which was everything they owned."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}

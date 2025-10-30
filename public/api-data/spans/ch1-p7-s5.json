@@ -1,0 +1,544 @@
+{
+  "span": {
+    "id": "ch1-p7-s5",
+    "originalHtml": "Then the customer of comparatively tender years would get suddenly disconcerted at having to deal with a woman, and with rage in his heart would proffer a request for a bottle of marking ink, retail value sixpence (price in <Mr-Verloc>Verloc&apos;s</Mr-Verloc> shop one-and-sixpence), which, once outside, he would drop stealthily into the gutter.",
+    "originalText": "Then the customer of comparatively tender years would get suddenly disconcerted at having to deal with a woman, and with rage in his heart would proffer a request for a bottle of marking ink, retail value sixpence (price in Verloc's shop one-and-sixpence), which, once outside, he would drop stealthily into the gutter.",
+    "chapterId": "1",
+    "paragraphId": "7",
+    "sentenceId": "5"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "A young customer would become uncomfortable when dealing with a woman. Angry, he would ask for a bottle of marking ink. It was cheap elsewhere, but cost more at <Mr-Verloc>Verloc's</Mr-Verloc> shop. Once outside, he would secretly throw it into the gutter.",
+    "claude-sonnet-4.5": "Then the younger customer would suddenly feel uncomfortable dealing with a woman. Angry, he would ask for a bottle of marking ink. The ink normally cost sixpence, but in <Mr-Verloc>Verloc's</Mr-Verloc> shop it cost one-and-sixpence. Once outside, he would secretly drop the bottle into the gutter.",
+    "deepseek-r1t2-chimera": "The young customer suddenly felt uncomfortable dealing with a woman. Angry, he asked for a bottle of marking ink. The ink usually cost sixpence, but in <Mr-Verloc>Verloc's</Mr-Verloc> shop, it was one-and-sixpence. Once outside, he secretly dropped it into the gutter.",
+    "gemini-2.5-flash": "Then, a young customer would suddenly feel uncomfortable having to deal with a woman. Angrily, he would ask for a bottle of marking ink. This ink normally cost sixpence, but <Mr-Verloc>Verloc's</Mr-Verloc> shop sold it for one-and-sixpence. Once he was outside, he would secretly drop it into the gutter.",
+    "gemini-2.5-flash-preview-09-2025": "The young customer was suddenly upset because he had to deal with a woman. Angry, he asked for a bottle of marking ink. The retail price was sixpence, but <Mr-Verloc>Verloc's</Mr-Verloc> shop charged one-and-sixpence. Once outside, he secretly dropped the ink into the gutter.",
+    "gemini-2.5-pro": "The young customer would get flustered and angry when he had to deal with a woman. He would ask for a bottle of marking ink. In <Mr-Verloc>Verloc's</Mr-Verloc> shop, it cost one-and-sixpence, but it was really only worth sixpence. Once outside, he would secretly drop the bottle in the gutter.",
+    "gemma-3-27b-it": "Then a young customer would become upset when he realized he had to talk to a woman. He would angrily ask for a bottle of marking ink, which cost sixpence elsewhere but one-and-sixpence in Verloc's shop. After leaving the shop, he would secretly drop the ink into the street.",
+    "glm-4.5-air": "Then a young customer would get suddenly flustered at having to deal with a woman. Angrily, he would ask for a bottle of marking ink. Normally, the ink costs sixpence, but at <Mr-Verloc>Verloc's</Mr-Verloc> shop it costs one-and-sixpence. After leaving, he would secretly drop the ink into the gutter.",
+    "glm-4.6-exacto": "A young customer would suddenly feel uneasy about dealing with a woman. He would angrily ask for a bottle of marking ink, which was worth sixpence. In Verloc's shop, it cost one-and-sixpence. Once he was outside, he would secretly drop the ink into the gutter.",
+    "gpt-5": "Then the young customer would suddenly feel uneasy dealing with a woman. Angry, he would ask for a bottle of marking ink. The retail price was sixpence, but in <Mr-Verloc>Verloc's</Mr-Verloc> shop it was one-and-sixpence. Once outside, he would quietly drop it into the gutter.",
+    "gpt-5-mini": "A fairly young customer would suddenly feel uneasy about dealing with a woman. Angry, he would ask for a bottle of marking ink that sold for sixpence at retail (one-and-sixpence in <Mr-Verloc>Verloc's</Mr-Verloc> shop). Once outside, he would secretly drop it into the gutter.",
+    "gpt-oss-20b": "The customer, mainly developing spots faking the…………...",
+    "grok-4-fast": "Then the young customer would suddenly feel uneasy dealing with a woman. Angry inside, he would ask for a bottle of marking ink. It normally costs sixpence. But in <Mr-Verloc>Verloc's</Mr-Verloc> shop, it costs one-and-sixpence. Once outside, he would quietly drop it into the gutter.",
+    "kimi-k2-0905-exacto": "The young customer would feel uneasy when he had to speak to a woman. He would angrily ask for a bottle of marking ink and pay one-and-sixpence. Once outside, he would quietly drop the ink into the gutter.",
+    "llama-4-maverick": "The young customer would get flustered when <Winnie-Verloc>Mrs. Verloc</Winnie-Verloc> served him. Angrily, he'd ask for marking ink that cost sixpence, but was sold for one-and-sixpence in <Mr-Verloc>Verloc's</Mr-Verloc> shop. As soon as he was outside, he'd secretly throw it into the gutter.",
+    "minimax-m2": "Young customers would get confused when they had to deal with a woman. Angry at heart, they would ask for marking ink. The ink normally cost sixpence, but at <Mr-Verloc>Verloc's</Mr-Verloc> shop it cost one-and-sixpence. Once outside, they would secretly drop it in the gutter."
+  },
+  "evaluations": [
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gemini-2.5-flash",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gemma-3-27b-it",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "glm-4.5-air",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "glm-4.6-exacto",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gpt-5",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "gpt-oss-20b",
+      "rating": 0,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "llama-4-maverick",
+      "rating": 1,
+      "updatedAt": "2025-10-30 11:23:01"
+    },
+    {
+      "spanId": "ch1-p7-s5",
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "updatedAt": "2025-10-30 11:23:01"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": 5849,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "claude-sonnet-4.5",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "claude-sonnet-4.5",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5850,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "deepseek-r1t2-chimera",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "deepseek-r1t2-chimera",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5851,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash-preview-09-2025",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash-preview-09-2025",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5852,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-pro",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-pro",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5853,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-5",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5854,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-5-mini",
+      "result": "draw",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-5-mini",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5855,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "gemma-3-27b-it",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gemma-3-27b-it",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5856,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "glm-4.5-air",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "glm-4.5-air",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5857,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "glm-4.6-exacto",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "glm-4.6-exacto",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5858,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "kimi-k2-0905-exacto",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "kimi-k2-0905-exacto",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5859,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "llama-4-maverick",
+      "result": "draw",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "llama-4-maverick",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5860,
+      "spanId": "ch1-p7-s5",
+      "modelA": "grok-4-fast",
+      "modelB": "minimax-m2",
+      "result": "a",
+      "keptModel": "grok-4-fast",
+      "canonicalA": "grok-4-fast",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5861,
+      "spanId": "ch1-p7-s5",
+      "modelA": "grok-4-fast",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "grok-4-fast",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5862,
+      "spanId": "ch1-p7-s5",
+      "modelA": "grok-4-fast",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "grok-4-fast",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5863,
+      "spanId": "ch1-p7-s5",
+      "modelA": "grok-4-fast",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "grok-4-fast",
+      "canonicalA": "gpt-oss-20b",
+      "canonicalB": "grok-4-fast",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5864,
+      "spanId": "ch1-p7-s5",
+      "modelA": "minimax-m2",
+      "modelB": "claude-haiku-4.5",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5865,
+      "spanId": "ch1-p7-s5",
+      "modelA": "minimax-m2",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5866,
+      "spanId": "ch1-p7-s5",
+      "modelA": "minimax-m2",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "minimax-m2",
+      "canonicalA": "gpt-oss-20b",
+      "canonicalB": "minimax-m2",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5867,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gemini-2.5-flash",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gemini-2.5-flash",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5868,
+      "spanId": "ch1-p7-s5",
+      "modelA": "claude-haiku-4.5",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "claude-haiku-4.5",
+      "canonicalA": "claude-haiku-4.5",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 11:23:01"
+    },
+    {
+      "id": 5869,
+      "spanId": "ch1-p7-s5",
+      "modelA": "gemini-2.5-flash",
+      "modelB": "gpt-oss-20b",
+      "result": "a",
+      "keptModel": "gemini-2.5-flash",
+      "canonicalA": "gemini-2.5-flash",
+      "canonicalB": "gpt-oss-20b",
+      "createdAt": "2025-10-30 11:23:01"
+    }
+  ],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "rating": 2,
+      "wins": 7,
+      "losses": 2,
+      "draws": 6,
+      "tieGroupId": "claude-haiku-4.5"
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "rating": 1,
+      "wins": 1,
+      "losses": 9,
+      "draws": 5,
+      "tieGroupId": "gemini-2.5-flash"
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "rating": 0,
+      "wins": 0,
+      "losses": 15,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "rating": 2,
+      "wins": 15,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "rating": 2,
+      "wins": 14,
+      "losses": 1,
+      "draws": 0
+    }
+  },
+  "tieGroups": [
+    {
+      "groupId": "claude-haiku-4.5",
+      "representative": "claude-haiku-4.5",
+      "models": [
+        "claude-haiku-4.5",
+        "claude-sonnet-4.5",
+        "deepseek-r1t2-chimera",
+        "gemini-2.5-flash-preview-09-2025",
+        "gemini-2.5-pro",
+        "gpt-5",
+        "gpt-5-mini"
+      ]
+    },
+    {
+      "groupId": "gemini-2.5-flash",
+      "representative": "gemini-2.5-flash",
+      "models": [
+        "gemini-2.5-flash",
+        "gemma-3-27b-it",
+        "glm-4.5-air",
+        "glm-4.6-exacto",
+        "kimi-k2-0905-exacto",
+        "llama-4-maverick"
+      ]
+    }
+  ],
+  "outstandingPairs": [],
+  "goodModels": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gpt-5",
+    "gpt-5-mini",
+    "grok-4-fast",
+    "minimax-m2"
+  ],
+  "note": null
+}

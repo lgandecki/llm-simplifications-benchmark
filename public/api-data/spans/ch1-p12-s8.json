@@ -1,0 +1,150 @@
+{
+  "span": {
+    "id": "ch1-p12-s8",
+    "originalHtml": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to theatres, as such a nice gentleman ought to have done.",
+    "originalText": "He never offered to take Winnie to theatres, as such a nice gentleman ought to have done.",
+    "chapterId": "1",
+    "paragraphId": "12",
+    "sentenceId": "8"
+  },
+  "models": [
+    "claude-haiku-4.5",
+    "claude-sonnet-4.5",
+    "deepseek-r1t2-chimera",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-09-2025",
+    "gemini-2.5-pro",
+    "gemma-3-27b-it",
+    "glm-4.5-air",
+    "glm-4.6-exacto",
+    "gpt-5",
+    "gpt-5-mini",
+    "gpt-oss-20b",
+    "grok-4-fast",
+    "kimi-k2-0905-exacto",
+    "llama-4-maverick",
+    "minimax-m2"
+  ],
+  "outputs": {
+    "claude-haiku-4.5": "He never asked <Winnie-Verloc>Winnie</Winnie-Verloc> to go to the theatre, even though a nice gentleman should have.",
+    "claude-sonnet-4.5": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the theatre. A nice gentleman should have done that.",
+    "deepseek-r1t2-chimera": "He never took <Winnie-Verloc>Winnie</Winnie-Verloc> to the theater. A nice gentleman should have done that.",
+    "gemini-2.5-flash": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to theatres, even though a kind gentleman should have.",
+    "gemini-2.5-flash-preview-09-2025": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the theatre. This is something a nice gentleman would have done.",
+    "gemini-2.5-pro": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the theater, which a nice gentleman should have done.",
+    "gemma-3-27b-it": "He never took <Winnie-Verloc>Winnie</Winnie-Verloc> to the theater, even though a kind man should have.",
+    "glm-4.5-air": "He never asked to take <Winnie-Verloc>Winnie</Winnie-Verloc> to theatres, which a nice gentleman should have done.",
+    "glm-4.6-exacto": "He never took <Winnie-Verloc>Winnie</Winnie-Verloc> to the theater, which a nice gentleman should have done.",
+    "gpt-5": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the theater. A gentleman should have.",
+    "gpt-5-mini": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the theatre. A proper gentleman would have.",
+    "gpt-oss-20b": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to the movies, even though a good man would have.",
+    "grok-4-fast": "He never offered to take <Winnie-Verloc>Winnie</Winnie-Verloc> to theaters. A nice gentleman should have done that.",
+    "kimi-k2-0905-exacto": "He never asked <Winnie-Verloc>Winnie</Winnie-Verloc> to go to the theatre, but a nice gentleman should have done that.",
+    "llama-4-maverick": "He never took <Winnie-Verloc>Winnie</Winnie-Verloc> to the theatre like a proper gentleman should.",
+    "minimax-m2": "He didn't take <Winnie-Verloc>Winnie</Winnie-Verloc> to plays. A nice man would have taken her."
+  },
+  "evaluations": [],
+  "comparisons": [],
+  "statsByModel": {
+    "claude-haiku-4.5": {
+      "modelId": "claude-haiku-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "claude-sonnet-4.5": {
+      "modelId": "claude-sonnet-4.5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "deepseek-r1t2-chimera": {
+      "modelId": "deepseek-r1t2-chimera",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash": {
+      "modelId": "gemini-2.5-flash",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-flash-preview-09-2025": {
+      "modelId": "gemini-2.5-flash-preview-09-2025",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemini-2.5-pro": {
+      "modelId": "gemini-2.5-pro",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gemma-3-27b-it": {
+      "modelId": "gemma-3-27b-it",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.5-air": {
+      "modelId": "glm-4.5-air",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "glm-4.6-exacto": {
+      "modelId": "glm-4.6-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5": {
+      "modelId": "gpt-5",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-5-mini": {
+      "modelId": "gpt-5-mini",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "gpt-oss-20b": {
+      "modelId": "gpt-oss-20b",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "grok-4-fast": {
+      "modelId": "grok-4-fast",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "kimi-k2-0905-exacto": {
+      "modelId": "kimi-k2-0905-exacto",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "llama-4-maverick": {
+      "modelId": "llama-4-maverick",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    },
+    "minimax-m2": {
+      "modelId": "minimax-m2",
+      "wins": 0,
+      "losses": 0,
+      "draws": 0
+    }
+  },
+  "tieGroups": [],
+  "outstandingPairs": [],
+  "goodModels": [],
+  "note": null
+}
